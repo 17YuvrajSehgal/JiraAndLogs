@@ -16,5 +16,6 @@
     "repo": "17YuvrajSehgal/JiraAndLogs"
   },
   "created": "2026-11-27T00:34-05:00",
-  "engine_version": "0.3.0"
+  "engine_version": "0.6.0",
+  "readers_parallel": 20
 }
