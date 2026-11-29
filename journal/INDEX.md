@@ -3,3 +3,42 @@
 One line per entry. Read this first, then open only the entries you need.
 
 - [0001](0001-2026-11-27-project-adopted-by-the-research-engine.md) 2026-11-27 · decision · project adopted by the research engine
+- [0002](0002-2026-11-27-q1-which-main-contribution-should-the-revised-pape.md) 2026-11-27 · question · Q1: Which main contribution should the revised paper carry: extrinsic-
+- [0003](0003-2026-11-27-q2-can-we-run-a-human-study-who-are-the-raters-is-.md) 2026-11-27 · question · Q2: Can we run a human study (who are the raters, is ethics clearance 
+- [0004](0004-2026-11-27-q3-what-real-or-realistic-telemetry-can-we-use-ind.md) 2026-11-27 · question · Q3: What real or realistic telemetry can we use: industry partner data
+- [0005](0005-2026-11-27-q5-what-is-the-status-of-the-inquest-challenge-7-p.md) 2026-11-27 · question · Q5: What is the status of the INQUEST (Challenge 7) paper: accepted, r
+- [0006](0006-2026-11-27-stage-1-start-reviews-read-reviewer-table-built-pl.md) 2026-11-27 · note · Stage 1 start: reviews read, reviewer table built, planning answers
+- [0007](0007-2026-11-27-lit-search-round-1-candidates-1-md-50-papers-3-tie.md) 2026-11-27 · note · Lit search round 1: candidates-1.md (50 papers, 3 tiers)
+- [0008](0008-2026-11-27-q6-which-papers-from-candidates-1-md-should-be-fet.md) 2026-11-27 · question · Q6: Which papers from candidates-1.md should be fetched and read in ro
+- [0009](0009-2026-11-27-fetch-round-1-43-of-50-papers-downloaded-7-missing.md) 2026-11-27 · note · Fetch round 1: 43 of 50 papers downloaded, 7 missing
+- [0010](0010-2026-11-27-read-paper-round-1-batch-a-in-progress-7-of-13-tie.md) 2026-11-27 · note · Read-paper round 1 batch A in progress: 7 of 13 Tier 1 notes written
+- [0011](0011-2026-11-27-read-paper-round-1-12-of-13-tier-1-notes-written-p.md) 2026-11-27 · note · Read-paper round 1: 12 of 13 Tier 1 notes written; public telemetry benchmarks are all injected
+- [0012](0012-2026-11-27-round-1-batch-a-done-13-tier-1-2-tier-2-notes-spot.md) 2026-11-27 · note · Round 1 batch A done: 13 Tier 1 + 2 Tier 2 notes, spot-checked, INDEX written
+- [0013](0013-2026-11-27-round-1-batch-b-5-more-notes-lueders-clarke-pace-l.md) 2026-11-27 · note · Round 1 batch B: 5 more notes (Lueders, Clarke, PACE-LM, OM-RAG, eARCO); OM-RAG is the closest prior design
+- [0014](0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md) 2026-11-27 · decision · Gap analysis round 1 and PLAN.md sections 1-4 drafted: 'when does incident memory help or hurt RCA'
+- [0015](0015-2026-11-27-7-missing-papers-received-p-001-read-partial-overl.md) 2026-11-27 · note · 7 missing papers received; P-001 read: partial overlap in title only; reviewer-named systems read
+- [0016](0016-2026-11-27-reframing-proposal-before-g1-real-data-study-of-in.md) 2026-11-27 · idea · Reframing proposal before G1: real-data study of incident memory using the Challenge 7 benchmark, PJD v7 and WoL v2
+- [0017](0017-2026-11-27-lit-review-continues-round-2-searches-launched-4-m.md) 2026-11-27 · note · Lit review continues: round-2 searches launched; 4 more round-1 notes (Agrawal, Huang, Zhang 2023, Chakraborty)
+- [0018](0018-2026-11-27-lit-search-round-2-candidates-2-md-22-tier-1-30-ti.md) 2026-11-27 · note · Lit search round 2: candidates-2.md (22 Tier 1 + 30 Tier 2); 3 more round-1 notes
+- [0019](0019-2026-11-27-fetch-round-2-17-of-21-tier-1-papers-downloaded-4-.md) 2026-11-27 · note · Fetch round 2: 17 of 21 Tier 1 papers downloaded, 4 missing (P-008..P-011)
+- [0020](0020-2026-11-27-round-2-reads-so-far-repomem-and-ablots-replicatio.md) 2026-11-27 · note · Round-2 reads so far: RepoMem and ABLoTS replication do not close the gap; 9 more notes
+- [0021](0021-2026-11-27-round-2-reads-6-more-notes-index-now-has-all-48-no.md) 2026-11-27 · note · Round-2 reads: 6 more notes; INDEX now has all 48 notes
+- [0022](0022-2026-11-27-round-2-reads-nearly-done-56-notes-spot-check-of-3.md) 2026-11-27 · note · Round-2 reads nearly done: 56 notes; spot-check of 30 newest notes passed; time-admissibility evidence is thin
+- [0023](0023-2026-11-27-gap-analysis-round-2-recommend-framing-b-incident-.md) 2026-11-27 · decision · Gap analysis round 2: recommend Framing B (incident memory on real issue trackers); owner decision pending
+- [0024](0024-2026-11-27-p-008-p-011-received-and-readable-two-pdfs-still-u.md) 2026-11-27 · note · P-008..P-011 received and readable; two PDFs still unreadable (Amiraz 2025, Faggioli 2023)
+- [0025](0025-2026-11-27-four-more-notes-kim-2013-davies-2012-ye-2016-kochh.md) 2026-11-27 · note · Four more notes (Kim 2013, Davies 2012, Ye 2016, Kochhar 2014): a frequency prior is the key control
+- [0026](0026-2026-11-28-g1-request-withdrawn.md) 2026-11-28 · gate · G1 request withdrawn
+- [0027](0027-2026-11-28-q-007-answered-direction-b-incident-memory-on-real.md) 2026-11-28 · question · Q-007 answered: Direction B: incident memory on real issue trackers. Do...
+- [0028](0028-2026-11-28-setting-readers-parallel-none-20.md) 2026-11-28 · note · setting readers_parallel: None -> 20
+- [0029](0029-2026-11-28-raw-data-restored-into-a-new-c7-mongo-container-pj.md) 2026-11-28 · note · Raw data restored into a new c7-mongo container: PJD v7 (2,686,282 issues) and WoL v2 JIRA (489,560)
+- [0030](0030-2026-11-28-q-004-deferred-work-with-the-owner-s-choices-direc.md) 2026-11-28 · question-deferred · Q-004 deferred: Work with the owner's choices: direction B (Q-007) and ASE 2
+- [0031](0031-2026-11-28-dataset-study-file-level-precedent-is-near-univers.md) 2026-11-28 · decision · Dataset study: file-level precedent is near-universal (92%); exact-symptom look-alikes mostly point elsewhere (21% share a file); engineer links are rare but precise (74%)
+- [0032](0032-2026-11-28-reframe-rqs-to-the-engineer-s-real-question-find-t.md) 2026-11-28 · idea · Reframe RQs to the engineer's real question: find the precedent earlier than engineers did; flag regressions; stay silent on look-alikes
+- [0033](0033-2026-11-28-q-015-answered-real-world-version-headline-have-we.md) 2026-11-28 · question · Q-015 answered: Real-world version: headline = 'have we seen this...
+- [0034](0034-2026-11-28-q-011-answered-true-match-engineer-link-to-an-earl.md) 2026-11-28 · question · Q-011 answered: True match = engineer link to an earlier resolved issue,...
+- [0035](0035-2026-11-28-q-010-answered-full-rebuild-across-70-projects-min.md) 2026-11-28 · question · Q-010 answered: Full rebuild across ~70 projects: mine fresh with WoL v2...
+- [0036](0036-2026-11-28-feasibility-on-all-projects-1-980-late-found-links.md) 2026-11-28 · note · Feasibility on all projects: 1,980 late-found links, 1,453 Regression links; full rebuild gives ~45-50K scored reports, not 85-90K
+- [0037](0037-2026-11-28-27-new-repos-cloned-21-keep-45-of-eligible-reports.md) 2026-11-28 · note · 27 new repos cloned; 21 keep (>=45% of eligible reports linked to a commit), 6 dropped; rebuild estimate ~47K scored reports
+- [0038](0038-2026-11-28-plan-md-draft-2-have-we-seen-this-before-rq1-rq6-o.md) 2026-11-28 · decision · PLAN.md draft 2: 'Have we seen this before?' (RQ1-RQ6 on ~52 real projects, ground truth from links and git)
+- [0039](0039-2026-11-28-g1-approved.md) 2026-11-28 · gate · G1 approved
+- [0040](0040-2026-11-28-moved-to-stage-2-scope.md) 2026-11-28 · stage · moved to stage 2 Scope

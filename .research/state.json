@@ -1,10 +1,16 @@
 {
-  "stage": 1,
-  "gates": {},
+  "stage": 2,
+  "gates": {
+    "G1": {
+      "by": "Yuvraj Sehgal",
+      "at": "2026-11-28T21:32-05:00",
+      "how": "dashboard"
+    }
+  },
   "gate_requests": {},
   "tasks": {},
   "active": null,
-  "next_step": "",
+  "next_step": "Stage 2 (/scope-rq): break RQ1-RQ6 into tasks with contracts; first task = re-mining script for 52 projects + go/no-go check on the 31 cloned projects. Lock plan at G2.",
   "plan": {
     "version": 0,
     "locked": false

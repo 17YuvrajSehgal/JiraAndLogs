@@ -9,8 +9,136 @@ None.
 
 ## Open, other
 
-None.
+- **Q-004** (needs: supervisor; asked 2026-11-27 by claude)
+  Q4: What has the supervisor said about the direction and the venue (ASE 2027 vs journal)?
+  _Deferred. Default for now:_ Work with the owner's choices: direction B (Q-007) and ASE 2027 as the target (Q-013 default). (answer expected: when the supervisor gives input)
+- **Q-008** (needs: owner; asked 2026-11-28 by claude)
+  What happens to ARISE and the old synthetic datasets (Online Boutique, OTel Demo) in the revised paper?
+  _Why it matters:_ Decides whether the paper is about a system or about memory, and how much of the ICSE draft is kept.
+  _Comes after:_ Q-007
+  _What was found:_ Under direction B the paper studies memory itself, so a single system in the centre would invite the 'just another system' novelty critique again. The synthetic datasets have generated tickets, which reviewers flagged as label lookup risk (retrieval can find the answer because the ticket was generated from it).
+  _Where it comes from:_ [journal/0023-2026-11-27-gap-analysis-round-2-recommend-framing-b-incident-.md](journal/0023-2026-11-27-gap-analysis-round-2-recommend-framing-b-incident-.md); [literature/gap-analysis.md](literature/gap-analysis.md); [journal/0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md](journal/0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md); [ICSE/main.tex](ICSE/main.tex)
+  - option **ARISE central**: keep it as the main system; cost: low; risk: novelty critique stays
+  - option **ARISE as one retriever**: compare it with BM25, dense retrieval, frequency prior; cost: medium; risk: ARISE may not win, which is fine for a measurement paper
+  - option **Synthetic data to appendix**: keep OB/OTel results as a small side check; cost: pages
+  - option **Synthetic data dropped**: cleanest story; risk: lose the telemetry angle
+  _Recommendation:_ ARISE as one retriever and drop the synthetic datasets, because under B the contribution is the measurement, not the system.
+  _Deferred. Default for now:_ ARISE becomes one retriever among several; the synthetic datasets are dropped.
+- **Q-009** (needs: owner; asked 2026-11-28 by claude)
+  How should the paper relate to INQUEST (Challenge 7, under review): when is its decision due, and do the co-authors stay the same?
+  _Why it matters:_ Both papers use the same data and the same authors. Double-blind rules and 'same result twice' risk depend on the timing and author list.
+  _Comes after:_ Q-007
+  _What was found:_ Q-005: INQUEST is under review; ARISE must not reuse its result and may cite it only in an anonymity-safe way. INQUEST treats memory as one BM25 voting signal for file localization, ablated only in the retrieval layer; its paper says the agent-level contribution of memory is not measured. Its retrieval table shows memory barely changes between easy and hard reports (43.8% vs 40.2% top-5), while trace matching scores zero on hard reports.
+  _Where it comes from:_ [journal/0005-2026-11-27-q5-what-is-the-status-of-the-inquest-challenge-7-p.md](journal/0005-2026-11-27-q5-what-is-the-status-of-the-inquest-challenge-7-p.md); [journal/0016-2026-11-27-reframing-proposal-before-g1-real-data-study-of-in.md](journal/0016-2026-11-27-reframing-proposal-before-g1-real-data-study-of-in.md); [industry-c7/README.md](industry-c7/README.md); [industry-c7/data/results/memory-effectiveness.json](industry-c7/data/results/memory-effectiveness.json)
+  - option **Build on it now**: reuse the benchmark, cite anonymously, separate claims; risk: reviewers see overlap
+  - option **Wait for its decision**: start only after INQUEST is decided; risk: lose weeks before ASE 2027
+  _Recommendation:_ Build on it now with separate claims, because the memory questions are not answered in INQUEST. I need the decision date and the author list to plan the citation.
+  _Deferred. Default for now:_ Build on the Challenge 7 benchmark, cite INQUEST anonymously, and keep claims separate (INQUEST = localization, this paper = memory).
+- **Q-012** (needs: owner; asked 2026-11-28 by claude)
+  Which systems should consume the memory in the experiments: retrievers only, or retrievers plus LLMs?
+  _Why it matters:_ Decides cluster cost. LLM runs need GPU time on DRAC; I will give GPU-hour numbers before submitting anything.
+  _Comes after:_ Q-007
+  _What was found:_ Required baselines from the full reads: no memory, frequency prior (Davies 2012: matched similarity memory), BM25, nearest-issue label lookup, random earlier issues, look-alike issues with a different fix. Every system must be scored on the same reports, including ones that decline to answer (Kim 2013). Prior LLM memory papers (Zhang 2024, OM-RAG) used one model.
+  _Where it comes from:_ [journal/0025-2026-11-27-four-more-notes-kim-2013-davies-2012-ye-2016-kochh.md](journal/0025-2026-11-27-four-more-notes-kim-2013-davies-2012-ye-2016-kochh.md); [notes/Kim_2013_TwoPhaseBugLocalization.md](notes/Kim_2013_TwoPhaseBugLocalization.md); [notes/Zhang_2024_ICLRootCausingGPT4.md](notes/Zhang_2024_ICLRootCausingGPT4.md); [notes/Guan_2026_OMRAG.md](notes/Guan_2026_OMRAG.md)
+  - option **Retrievers only**: CPU, cheap; risk: reviewers ask about LLMs
+  - option **Retrievers plus LLMs on a sample**: shows whether memory helps or harms an LLM; cost: GPU hours
+  _Recommendation:_ Retrievers on all reports plus 2-3 open LLMs on a sample, because the help/harm question matters most for LLM users and a sample keeps GPU cost bounded.
+  _Deferred. Default for now:_ Retrievers (no memory, frequency prior, BM25, dense, label lookup, random earlier issues) on all reports; 2-3 open LLMs of different size on a sample.
+- **Q-013** (needs: owner; asked 2026-11-28 by claude)
+  Which venue: ASE 2027 (March deadline) or a journal (TOSEM or EMSE)?
+  _Why it matters:_ Sets the deadline and page budget. Also depends on the supervisor's view (Q-004).
+  _Comes after:_ Q-007
+  _What was found:_ Earlier sessions set ASE 2027 as the target, open to other venues. A measurement-only paper was kept as a journal fallback (journal 0014).
+  _Where it comes from:_ [journal/0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md](journal/0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md); [QUESTIONS.md](QUESTIONS.md)
+  - option **ASE 2027**: fast; risk: tight timeline with new experiments
+  - option **Journal (TOSEM/EMSE)**: more space for the full measurement; risk: slower
+  _Recommendation:_ ASE 2027 if the feasibility counts show enough cases, otherwise a journal, because the counts decide whether the study fits a conference.
+  _Deferred. Default for now:_ ASE 2027, if the feasibility counts look good.
+- **Q-014** (needs: owner; asked 2026-11-28 by claude)
+  Who are the 2-3 raters for the human check, when are they available, and do we need to ask the ethics office?
+  _Why it matters:_ Rater time and any ethics approval have long lead times, so they must be planned before experiments.
+  _Comes after:_ Q-007
+  _What was found:_ Q-002 answer: authors and lab mates, 2-3 people, about 200-400 pairs, no external recruiting. Kochhar 2014 used two PhD students with no agreement score, which reviewers would now criticise, so we report one. Rating public issues may or may not need approval at Brock; I am not sure.
+  _Where it comes from:_ [journal/0003-2026-11-27-q2-can-we-run-a-human-study-who-are-the-raters-is-.md](journal/0003-2026-11-27-q2-can-we-run-a-human-study-who-are-the-raters-is-.md); [notes/Kochhar_2014_BiasesBugLocalization.md](notes/Kochhar_2014_BiasesBugLocalization.md)
+  - option **Lab raters, ask ethics office first**: safe; cost: a short email and wait
+  - option **Lab raters, no ethics check**: faster; risk: a problem at publication
+  _Recommendation:_ Lab raters and a short email to the ethics office now, because the answer may take weeks and costs nothing to ask.
+  _Deferred. Default for now:_ Authors and lab mates, 200-400 pairs, written rubric, agreement score (Q-002); ethics not yet asked.
+- **Q-016** (needs: owner; asked 2026-11-28 by claude)
+  Should closed-source projects (Atlassian Jira/Confluence/Bamboo, Minecraft, Red Hat product trackers; 10,836 reports) be used for the questions that need only engineer links (RQ1 how often a true match exists, RQ2 find it sooner)?
+  _Why it matters:_ They cannot be used for RQ3/RQ4 (no code), but RQ1/RQ2 need no code. Adds data from commercial products, which is closer to industry incidents.
+  _What was found:_ 10 closed-source projects with >=500 eligible reports: 10,836 reports, 914 linked to an earlier issue, 104 found late (>7 days), 14 regression links.
+  _Where it comes from:_ [docs/rebuild-repo-plan.csv](docs/rebuild-repo-plan.csv); [docs/dataset-study-2026-11-28.md](docs/dataset-study-2026-11-28.md)
+  - option **Yes, for RQ1/RQ2 only**: more and more industry-like data; risk: two different report sets across RQs, which must be stated clearly
+  - option **No**: one uniform set for all RQs; loses ~10K reports and 104 late cases
+  _Recommendation:_ Yes for RQ1/RQ2, because commercial-product trackers are the closest thing to industry incidents in the data, and the RQs do not need code.
+  _Deferred. Default for now:_ Include them in RQ1/RQ2, report them as a separate group.
 
 ## Answered or skipped (newest first)
 
-None.
+- **Q-015** (needs: owner; asked 2026-11-28 by claude)
+  Should the revised ARISE paper be 'When does the past repeat?': measure true precedents vs misleading look-alikes on ~70 real projects, test help vs harm, and add an ARISE gate that decides when to trust memory?
+  _Why it matters:_ This sets the research questions for the PLAN.md redraft and the G1 request.
+  _What was found:_ Dataset study: true precedents are a minority (engineer links 10.6%; exact symptom repeats 21.9%); about 4 of 5 exact-symptom look-alikes point to different code; file-level precedent (92%) is bug-proneness. New (scratch/ds_linktime.py, 38,001 C7 reports): engineers added the link to the earlier issue within 1 hour of filing in 52% of cases, but after more than 7 days in 19% (p90 = 36 days). Median resolution time is about the same with or without such a link (7.8 vs 7.2 days), so we cannot claim time savings from links. 706 links are typed Regression.
+  _Where it comes from:_ [scratch/ds_linktime.py](scratch/ds_linktime.py)
+  - option **Real-world reframe**: headline task = 'have we seen this before?' at filing time. T1 find the earlier issue that engineers only linked days or weeks later; T2 flag regressions of a past fix and point to that fix commit; T3 stay silent when there is no precedent or only look-alikes. Ground truth = engineers' own links (no git needed, scales to all projects). File localization becomes a secondary use.
+  _Recommendation:_ Real-world reframe, because its ground truth is what engineers actually did, it measures time saved over humans instead of a proxy, and it keeps the look-alike/abstention finding.
+  **Answer:** Real-world version: headline = 'have we seen this before?' at filing time. RQ1 how often a true precedent exists; RQ2 find the old issue sooner than engineers did; RQ3 spot regressions and the fix that broke again; RQ4 look-alikes mislead and harm; RQ5 ARISE gate that stays silent; RQ6 human raters. Ground truth from engineer links and fix commits.  
+  _by Yuvraj Sehgal on 2026-11-28T20:55_
+- **Q-011** (needs: owner; asked 2026-11-28 by claude)
+  How do we define a 'useful precedent' (an earlier issue that should help with a new report)?
+  _Why it matters:_ This is the ground-truth rule. Reviewers criticised the old relevance rule as self-defined, so it must come from outside (git and Jira), not from us.
+  _Comes after:_ Q-007
+  _What was found:_ Dataset study (docs/dataset-study-2026-11-28.md): 'an earlier fix changed the same file' holds for 92.3% of the 38,001 reports (median 22 such issues), so it measures bug-proneness, not a repeat of the problem. Exact-symptom matches (same exception + top frame) exist for 21.9% but share a fixed file only 20.8% of the time. Engineer links to an earlier resolved issue: 10.6% of reports, 74.1% share a fixed file.
+  _Where it comes from:_ [docs/dataset-study-2026-11-28.md](docs/dataset-study-2026-11-28.md)
+  - option **Links + fix overlap**: true precedent = engineer link to an earlier resolved issue, OR same symptom AND shares a fixed file; look-alike = same symptom, no shared file; none = neither. Raters check a sample.
+  - option **Same file only**: simple, but true for 92% of reports, so it cannot separate cases
+  _Recommendation:_ Links + fix overlap, because both labels come from outside our team and the data shows they separate true precedents from look-alikes.
+  **Answer:** True match = engineer link to an earlier resolved issue, OR same error signature AND the fixes changed the same code. Same error but different fixed code = look-alike. Raters check a sample.  
+  _by Yuvraj Sehgal on 2026-11-28T20:57_
+- **Q-010** (needs: owner; asked 2026-11-28 by claude)
+  Which data versions should the study use: World of Logs v2 and Public Jira Dataset v7 (as in INQUEST), or a newer World of Logs?
+  _Why it matters:_ Owner (Q-007 answer) wants the full WoL and PJD data, not only the 38,001 Challenge 7 reports. The question is now how to build a fresh, larger dataset, and what limits its size.
+  _Comes after:_ Q-007
+  _What was found:_ Challenge 7 funnel (industry-c7/data/benchmark/datasheet.json): in 27 projects, 70,999 WoL issues are log-bearing, fixed and low-uncertainty; 38,001 survive the git filters (fix commit found, source file changed). Memory pools hold 172,331 fix-linked issues. 33 bare git clones are in data/c7-repos. Both raw datasets are on this PC: PJD v7 at data/c7-dumps/pjd.archive (5.9 GB) and the full WoL v2 dump at data/WoL/WoL_v2_jira_gh_so.archive.gz (20 GB; its JIRA collection has 489,560 issues, taken from PJD; the rest is GitHub and StackOverflow). The c7-mongo container is gone, so both must be restored into a new MongoDB. Two limits do not go away with more data: (1) the query issue needs logs, or the study becomes plain bug localization, a crowded field; (2) ground truth needs a linked fix commit in a git repo we can clone. So the full trackers can be the memory pool and the precedent counts, but the scored reports will be fewer. I am not sure how many until we count.
+  _Where it comes from:_ [data/WoL/README.md](data/WoL/README.md)
+  - option **Hybrid**: reuse the INQUEST 27-project data (git fix files, memory pools) for the RQs that need fixed code (RQ3 regressions, RQ4 look-alike harm); use engineer links on all ~70 projects for RQ1, RQ2, RQ5 (no git needed); clone more repos only if RQ3/RQ4 counts are too small. Least extra work, still uses the full data.
+  _Recommendation:_ Hybrid, because only RQ3 and RQ4 need git fix files, and the 27 projects already have them; the link-based RQs can use all projects without mining.
+  **Answer:** Full rebuild across ~70 projects: mine fresh with WoL v2 + PJD v7 and git for every project, keeping both rules (logs in the report, a known fix commit). Do not reuse the INQUEST benchmark as is.  
+  _by Yuvraj Sehgal on 2026-11-28T20:58_
+- **Q-007** [blocking] (needs: owner; asked 2026-11-28 by claude)
+  Which direction should the revised paper take: A (controlled telemetry study, the current G1 draft), B (incident memory on the 38,001 real log-bearing issue reports from Challenge 7), or B plus a small part of A?
+  _Why it matters:_ Every other open decision (ARISE's role, datasets, precedent definition, systems, venue) depends on this one. After it is answered I run the feasibility counts (CPU only, about a day), redraft PLAN.md and request G1 again.
+  _What was found:_ 61 papers read in two rounds. 'Retrieved past incidents help an LLM' is already published several times (Zhang 2024, OM-RAG, OpsAgent, RCACopilot). Every public telemetry benchmark is fault injection with no ticket text, so direction A cannot answer reviewer comment R1.3 (real data), and simple LLM setups already reach 65-77% there. Five things no paper measures: (1) how often a useful earlier issue exists at filing time, (2) how old it is, (3) what memory changes when a true precedent exists, none exists, or only look-alikes exist, (4) whether a system can stay silent, (5) whether people agree the 'useful' issues are useful. Direction B can measure all five on real data with external ground truth (fix commits). Risks of B: the mechanism is old (BugLocator, Davies 2012), overlap with INQUEST, and the wording must be 'bug reports with logs', not 'incidents'. Davies 2012 found a text-free frequency control ('this method had a bug before') matched similar-report memory, so B needs a frequency-prior arm.
+  _Where it comes from:_ [journal/0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md](journal/0014-2026-11-27-gap-analysis-round-1-and-plan-md-sections-1-4-draf.md); [journal/0016-2026-11-27-reframing-proposal-before-g1-real-data-study-of-in.md](journal/0016-2026-11-27-reframing-proposal-before-g1-real-data-study-of-in.md); [journal/0023-2026-11-27-gap-analysis-round-2-recommend-framing-b-incident-.md](journal/0023-2026-11-27-gap-analysis-round-2-recommend-framing-b-incident-.md); [journal/0025-2026-11-27-four-more-notes-kim-2013-davies-2012-ye-2016-kochh.md](journal/0025-2026-11-27-four-more-notes-kim-2013-davies-2012-ye-2016-kochh.md); [literature/gap-analysis.md](literature/gap-analysis.md); [literature/lit-matrix.csv](literature/lit-matrix.csv); [notes/Davies_2012_BugReportSimilarity.md](notes/Davies_2012_BugReportSimilarity.md); [notes/Wang_2025_RepoMem.md](notes/Wang_2025_RepoMem.md); [notes/Niu_2024_ABLoTSReplication.md](notes/Niu_2024_ABLoTSReplication.md); [industry-c7/README.md](industry-c7/README.md); [ICSE/reviewer-coverage-table.md](ICSE/reviewer-coverage-table.md)
+  - option **B alone**: study incident memory on 38,001 real reports from 27 Jira projects; answers R1.3 and the novelty comments; cost: re-scoping and new experiments; risk: a null result, overlap wording with INQUEST
+  - option **B plus small A**: B as the main study, plus a short controlled telemetry check on Online Boutique / OTel Demo; cost: more pages and runs; risk: the A part adds little because those benchmarks have no ticket text
+  - option **A as drafted**: controlled telemetry study with generated tickets (current G1 draft); cost: lowest change; risk: R1.3 stays open and novelty stays weak (all reviewers gave Novelty=2)
+  _Recommendation:_ B alone, because it answers the most reviewer comments (R1.3, novelty, self-defined relevance rule) with real data and external ground truth, and the literature leaves room for a measured effect there.
+  **Answer:** Direction B: incident memory on real issue trackers. Do not restrict the study to the 38,001 Challenge 7 reports: use the full WoL and PJD data (millions of bugs) to build a larger, more robust dataset, unless there is a good reason not to.  
+  _by Yuvraj Sehgal on 2026-11-28T13:59_
+- **Q-006** [blocking] (needs: owner; asked 2026-11-27 by claude)
+  Q6: Which papers from candidates-1.md should be fetched and read in round 1?
+  _Why it matters:_ literature/candidates-1.md: Tier 1 = 14 papers that decide the contribution, Tier 2 = 18 for related work and study design, Tier 3 = background.
+  **Answer:** All of them: fetch and read all 50 papers in candidates-1.md.  
+  _by Yuvraj Sehgal on 2026-11-27T01:29_
+- **Q-005** (needs: owner; asked 2026-11-27 by claude)
+  Q5: What is the status of the INQUEST (Challenge 7) paper: accepted, rejected, or under review?
+  _Why it matters:_ The Challenge 7 paper already claims incident memory as a fault-localization signal. The main paper must not claim the same result twice.
+  **Answer:** Under review. ARISE must not reuse its result and can cite it only in a way that keeps anonymity.  
+  _by Yuvraj Sehgal on 2026-11-27T01:16_
+- **Q-003** [blocking] (needs: owner; asked 2026-11-27 by claude)
+  Q3: What real or realistic telemetry can we use: industry partner data, public RCA benchmarks, or synthetic only?
+  _Why it matters:_ R1.3 and R2.8: telemetry is synthetic, real data is text-only.
+  **Answer:** Public RCA benchmarks with fault ground truth, next to Online Boutique and OTel Demo. Candidates to be checked in the literature search.  
+  _by Yuvraj Sehgal on 2026-11-27T01:16_
+- **Q-002** [blocking] (needs: owner; asked 2026-11-27 by claude)
+  Q2: Can we run a human study (who are the raters, is ethics clearance needed)?
+  _Why it matters:_ R1.10, R1.11, R2.3 ask for human judgments. Needs raters and maybe ethics clearance (long lead time).
+  **Answer:** Yes: authors and lab mates as raters (2-3 people, about 200-400 pairs, written rubric, agreement score). No external recruiting.  
+  _by Yuvraj Sehgal on 2026-11-27T01:16_
+- **Q-001** [blocking] (needs: owner; asked 2026-11-27 by claude)
+  Q1: Which main contribution should the revised paper carry: extrinsic-usefulness system paper, measurement paper, or extrinsic first with measurement as fallback?
+  _Why it matters:_ All three reviewers scored Novelty=2. The repo holds two framings: measurement paper (current ICSE/ draft) and system paper with extrinsic RCA evaluation (todo-list.md, run 1 was null because of circularity).
+  **Answer:** Decide after the literature search and gap analysis.  
+  _by Yuvraj Sehgal on 2026-11-27T01:16_

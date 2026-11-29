@@ -1,1 +1,112 @@
-[]
+[
+  {
+    "id": "P-001",
+    "title": "When Does AI Actually Help in Incident Response? (ASE 2026)",
+    "url": "https://doi.org/10.1145/3832783.3837473",
+    "status": "got",
+    "note": "no open copy found; save as Unknown_2026_WhenDoesAIHelpIncidentResponse.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-002",
+    "title": "Large Language Models Can Provide Accurate and Interpretable Incident Triage (COMET, ISSRE 2024)",
+    "url": "https://doi.org/10.1109/issre62328.2024.00056",
+    "status": "got",
+    "note": "no open copy found; save as Wang_2024_COMET.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-003",
+    "title": "FLASH: A Workflow Automation Agent for Diagnosing Recurring Incidents (Microsoft Research 2024)",
+    "url": "https://www.microsoft.com/en-us/research/project/flash-a-reliable-workflow-automation-agent/publications/",
+    "status": "got",
+    "note": "not indexed in arXiv/OpenAlex/Crossref; save as Zhang_2024_FLASH.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-004",
+    "title": "Triangle: Empowering Incident Triage with Multi-Agent (ASE 2025)",
+    "url": "https://doi.org/10.1109/ase63991.2025.00062",
+    "status": "got",
+    "note": "no open copy found; save as Yu_2025_Triangle.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-005",
+    "title": "Intelligent Triage: Interpretable Incident Triage Workflow using LLM Extracted Triage Reasoning (ICSE-SEIP 2026)",
+    "url": "https://doi.org/10.1145/3786583.3786887",
+    "status": "got",
+    "note": "no open copy found; save as Unknown_2026_IntelligentTriage.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-006",
+    "title": "Nezha: Interpretable Fine-Grained Root Causes Analysis for Microservices on Multi-modal Observability Data (FSE 2023)",
+    "url": "https://doi.org/10.1145/3611643.3616249",
+    "status": "got",
+    "note": "no open copy found; save as Yu_2023_Nezha.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-007",
+    "title": "Revisiting the Performance Evaluation of Automated Approaches for the Retrieval of Duplicate Issue Reports (TSE)",
+    "url": "https://doi.org/10.1109/tse.2017.2755005",
+    "status": "got",
+    "note": "no open copy found; save as Rakha_2017_RevisitingDuplicateRetrievalEval.pdf",
+    "added": "2026-11-27T01:33-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T11:41-05:00"
+  },
+  {
+    "id": "P-008",
+    "title": "Where Should We Fix This Bug? A Two-Phase Recommendation Model (Kim et al., IEEE TSE 2013)",
+    "url": "https://doi.org/10.1109/tse.2013.24",
+    "status": "got",
+    "note": "no open copy; save as Kim_2013_TwoPhaseBugLocalization.pdf",
+    "added": "2026-11-27T15:24-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T15:55-05:00"
+  },
+  {
+    "id": "P-009",
+    "title": "Using Bug Report Similarity to Enhance Bug Localisation (Davies et al., WCRE 2012)",
+    "url": "https://doi.org/10.1109/wcre.2012.22",
+    "status": "got",
+    "note": "no open copy; save as Davies_2012_BugReportSimilarity.pdf",
+    "added": "2026-11-27T15:24-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T15:55-05:00"
+  },
+  {
+    "id": "P-010",
+    "title": "Mapping Bug Reports to Relevant Files: A Ranking Model, a Fine-Grained Benchmark, and Feature Evaluation (Ye et al., IEEE TSE 2016)",
+    "url": "https://doi.org/10.1109/tse.2015.2479232",
+    "status": "got",
+    "note": "no open copy; save as Ye_2016_MappingBugReportsToFiles.pdf",
+    "added": "2026-11-27T15:24-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T15:55-05:00"
+  },
+  {
+    "id": "P-011",
+    "title": "Potential Biases in Bug Localization: Do They Matter? (Kochhar et al., ASE 2014)",
+    "url": "https://doi.org/10.1145/2642937.2642997",
+    "status": "got",
+    "note": "no open copy via script (SMU repository has one: ink.library.smu.edu.sg/sis_research/2425); save as Kochhar_2014_BiasesBugLocalization.pdf",
+    "added": "2026-11-27T15:24-05:00",
+    "confirmed_by": "Yuvraj Sehgal",
+    "confirmed_at": "2026-11-27T15:55-05:00"
+  }
+]
