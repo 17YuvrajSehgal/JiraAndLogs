@@ -144,15 +144,117 @@ Provisional tasks named above: T1.1 new main contribution with an evaluation aga
 
 ## 8. Sub-objectives (tasks)
 
-Each RQ is broken into tasks. One task = one contract. Work happens one task at a time in stage 3.
+Each RQ is broken into tasks. One task = one contract. Work happens one task at a time in stage 3, in this order: T0.x, then T1.1, T2.1, T3.1, T4.1, T4.2, T5.1, T6.1, T7.x. Every task writes a `RUNLOG.md` line per run, fixes seeds, and stores every reported number in a result file under its folder. "Same reports" means every system in a table is scored on the identical report set.
 
-### T1.1: (name)
+### T0.1: Re-mine the benchmark on 52 projects
 
-- **Goal:** (the question this task answers)
-- **Method:** (exactly how; data, tools, metric, baseline)
-- **Evidence:** (what output proves it: table, figure, test, number)
-- **Done when:** (a check anyone can run)
-- **Files it may change (scope):** (e.g. `experiments/t1_1/*`, `paper/sections/method.tex`)
+- **Goal:** one fresh, uniform dataset of reports, fix commits, gold files and time-safe memory for all usable projects.
+- **Method:** port `industry-c7/scripts/mine_benchmark.py` and `build_memory_pools.py` into `experiments/t0_1/`, with one config per project (Jira key prefixes, repo, source extensions, link convention: subject / body / `Fixes:` trailer) for the 31 cloned and 21 new projects in `docs/rebuild-repo-plan.csv` (keep list). Report rule as in PLAN section 4. Memory = every issue of the project resolved before the report's creation, including issues without logs and without fix commits (fix files attached when known); duplicate cluster and the report itself excluded. Snapshot = parent of the first fix commit.
+- **Evidence:** `experiments/t0_1/benchmark/<project>.jsonl`, `<project>-memory.jsonl`, `datasheet.json` with the yield of every filter per project.
+- **Done when:** `python experiments/t0_1/check_benchmark.py` passes: (a) no report's fix commit is reachable from its snapshot; (b) no memory item was resolved after its report was created; (c) no memory item is the report or in its duplicate cluster; (d) the datasheet funnel sums match the jsonl line counts. The total report count is stated (expected about 47,000, estimate).
+- **Files it may change (scope):** `experiments/t0_1/**`
+
+### T0.2: Precedent labels (true precedent / look-alike / none)
+
+- **Goal:** for every report, the labels RQ1-RQ5 need, built only from engineer links and git.
+- **Method:** (1) engineer links: every link from a report to an issue resolved before filing, with link type and the time the link was added (Jira changelog); flag links added in bulk (more than 20 link edits by one user within one minute) as untimed. (2) error signature: exception class + first stack frame for Java, Python and C/C++ (gdb/backtrace and `assert` lines) traces; log template from the first error line with Drain (fixed parameters, seed). (3) labels per report-earlier issue pair: true precedent = engineer link, OR same signature AND the two fixes share a changed source file; look-alike = same signature AND no shared fixed file (both fixes known); late-found = first link added more than 7 days after filing.
+- **Evidence:** `experiments/t0_2/labels/<project>.jsonl`; `summary.json` with counts per label and project; a hand-checked sample of 50 signatures per language family in `signature_check.md`.
+- **Done when:** `python experiments/t0_2/check_labels.py` passes (every true-precedent target resolved before filing; no label uses information after filing except the link-added time, which is only used to define "late-found"); the 150-signature hand check has at least 90% correct extraction per language family, or the failing family is reported and excluded.
+- **Files it may change (scope):** `experiments/t0_2/**`
+
+### T0.3: Go / no-go check
+
+- **Goal:** decide whether RQ2 has enough cases and a useful difficulty level before the large runs.
+- **Method:** on the 31 already cloned projects after T0.1 and T0.2: count late-found reports; run BM25 (report summary + description + logs as query, earlier resolved issues as corpus) and random earlier issues; measure Hit@10 of the engineer-linked issue.
+- **Evidence:** `experiments/t0_3/go_no_go.json` and a short note in the journal.
+- **Done when:** the file states (a) late-found count, (b) BM25 Hit@10 and random Hit@10 with 95% bootstrap intervals, and (c) the decision by the rule in PLAN section 3: go if (a) >= 1,000 and BM25's interval is above random's and its point value is below 0.90; otherwise fall back to the measurement study and ask the owner.
+- **Files it may change (scope):** `experiments/t0_3/**`
+
+### T1.1 (RQ1): How often the past repeats
+
+- **Goal:** rate, age and spread of true precedents at filing time.
+- **Method:** from T0.2 labels: share of reports with at least one true precedent, with a look-alike only, and with neither; age of the newest true precedent; per project and by stratum (stack trace yes/no, fixed file named in the text yes/no, project language). Separate rows for link-based and signature+fix-based precedents. Closed-source trackers as a separate group if Q-016 says yes. 95% intervals by bootstrap over reports, clustered by project for the pooled numbers.
+- **Evidence:** `experiments/t1_1/rq1_table.csv`, `rq1_ages.csv`, one figure (rate per project with intervals).
+- **Done when:** `python experiments/t1_1/rq1.py` regenerates both tables from T0.2 output with no manual step, and the pooled numbers equal the per-project sums.
+- **Files it may change (scope):** `experiments/t1_1/**`
+
+### T2.1 (RQ2): Find it sooner than people did
+
+- **Goal:** can a system rank the engineer's later link at filing time, and how many days earlier.
+- **Method:** reports = late-found set (T0.2). Corpus = memory at filing time (T0.1). Systems: random earlier issue; most recent issues; BM25; a dense retriever (one open embedding model, fixed version); ARISE hybrid fusion; BM25 + logs-only query; an LLM re-ranker on the top 20 for a sample (model per Q-012). Metrics: Hit@1/5/10, MRR of the linked issue; lead time = link-added time minus filing time, summed over hits at k=5. Paired bootstrap + Benjamini-Hochberg between systems. Also report: share of late-found links that are Duplicate type (to separate from duplicate detection).
+- **Evidence:** `experiments/t2_1/rq2_results.csv`, `lead_time.csv`, per-report rankings `rankings/*.jsonl`.
+- **Done when:** all systems are scored on the same reports; `python experiments/t2_1/score.py` recomputes the table from the stored rankings; seeds fixed and recorded.
+- **Files it may change (scope):** `experiments/t2_1/**`
+
+### T3.1 (RQ3): Recognise an old bug that came back
+
+- **Goal:** can a system flag a regression and point to the earlier issue and fix.
+- **Method:** regression set = reports with a Regression-type link to an earlier resolved issue, plus reports whose bug-introducing commit (SZZ with blame on the fix's changed lines, skipping whitespace, comment and test lines) is the fix commit of an earlier issue. Non-regression controls = other reports of the same projects. Task A (flag): score per report, AUROC and precision at fixed recall. Task B (point): rank earlier issues, Hit@k of the regressed issue. Systems as in T2.1 plus a git-only baseline (earlier issues whose fix touched the report's gold files, most recent first).
+- **Evidence:** `experiments/t3_1/regression_set.jsonl` (with source: link / SZZ / both), `rq3_results.csv`.
+- **Done when:** a hand check of 50 SZZ regressions is recorded in `szz_check.md` with the share confirmed; `python experiments/t3_1/score.py` recomputes the results.
+- **Files it may change (scope):** `experiments/t3_1/**`
+
+### T4.1 (RQ4a): How often retrievers return look-alikes
+
+- **Goal:** what the top of each retriever's list contains: true precedents, look-alikes or neither.
+- **Method:** for all reports, the top 10 of each T2.1 system over the full memory; share of true precedents vs look-alikes at each rank; same by stratum.
+- **Evidence:** `experiments/t4_1/composition.csv`, one figure.
+- **Done when:** computed from stored rankings and T0.2 labels by one script; numbers per system sum to the list size.
+- **Files it may change (scope):** `experiments/t4_1/**`
+
+### T4.2 (RQ4b): Does a look-alike make the answer worse?
+
+- **Goal:** measure help and harm of memory on a downstream answer.
+- **Method:** downstream task = file localization (gold files from git). Arms on the same reports: no memory; frequency prior (most-fixed files before filing); memory = true precedent only; memory = look-alike only; memory = what the retriever returned. Consumers: the INQUEST-style voting localizer (memory votes for the files its issues fixed, fused with BM25 over code) on all reports with a true precedent or a look-alike; 2-3 open LLMs of different size on a stratified sample of at most 600 reports (Q-012; cluster jobs need the owner's approval and a GPU-hour estimate first). Metrics: Hit@1/5, MRR at file level; paired bootstrap + BH; helped / hurt counts per arm.
+- **Evidence:** `experiments/t4_2/arms.csv`, `helped_hurt.csv`, LLM outputs with prompts in `llm/`.
+- **Done when:** every arm is on the same reports; the look-alike arm vs no-memory difference has an interval; `score.py` recomputes everything from stored outputs.
+- **Files it may change (scope):** `experiments/t4_2/**`, `cluster/t4_2/**`
+
+### T5.1 (RQ5): The ARISE gate
+
+- **Goal:** show a past issue only when it is likely a true precedent; otherwise say "nothing relevant".
+- **Method:** gate input = the report and its retrieved top 10 (scores, score gaps, signature match, age, project base rate, link-type-free features only). Model: logistic regression and a gradient-boosted model, trained on earlier time folds and tested on later ones (rolling origin, per project). Label = top-1 is a true precedent. Baselines: always show; score threshold tuned on the training fold; frequency prior. Metrics: risk-coverage curve, area under it (AURC), precision at 50% coverage, share of look-alikes shown.
+- **Evidence:** `experiments/t5_1/risk_coverage.csv`, figure, `gate_model.json` with features and thresholds.
+- **Done when:** no test fold uses data from after its time; results on the same reports for all baselines; one script regenerates the figure.
+- **Files it may change (scope):** `experiments/t5_1/**`, `src/arise_gate/**`
+
+### T6.1 (RQ6): Human check
+
+- **Goal:** do people agree with the automatic labels.
+- **Method:** stratified sample of 300 report and past-issue pairs (true precedent by link, true precedent by signature+fix, look-alike, top-1 of ARISE that is neither); written rubric (true precedent / look-alike / unrelated); 2-3 raters (Q-014), blind to the label and the source; reuse `industry-c7/annotation/` tooling. Agreement: Fleiss' kappa (Cohen's for 2 raters) and agreement of the majority with each automatic label.
+- **Evidence:** `experiments/t6_1/sample.json`, `rubric.md`, `labels/`, `agreement.json`.
+- **Done when:** all pairs have all raters' labels; `agreement.py` recomputes kappa; raters' identities stored outside the artifact.
+- **Files it may change (scope):** `experiments/t6_1/**`
+
+### T7.1: Related systems and duplicate-detection baselines (R1.5)
+
+- **Goal:** answer R1.5 and the "this is duplicate detection" risk.
+- **Method:** comparison table of FLASH, Triangle, DeepCT, COMET, RCACopilot, OM-RAG and duplicate-detection tools (REP/BM25F per `notes/Zhang_2023_DuplicateBugHowFar.md`) by input, output, evaluation; run REP-style BM25F as an extra system in T2.1 and T3.1.
+- **Evidence:** `experiments/t7_1/related_table.md`; REP rows in the T2.1 and T3.1 tables.
+- **Done when:** every row cites a notes file; REP results are on the same reports.
+- **Files it may change (scope):** `experiments/t7_1/**`, `experiments/t2_1/**`, `experiments/t3_1/**`
+
+### T7.2: Reproducibility and claim checks (R1.9, R3.1, R3.2, R3.12, R3.13)
+
+- **Goal:** every paper number traces to a stored file and can be regenerated.
+- **Method:** `experiments/t7_2/verify_claims.py` with one exact check per number in the paper (as in `industry-c7/scripts/verify_claims.py`); seeds and intervals in every table; artifact layout and README; Zenodo bundle of the mined benchmark (both sources CC-BY-4.0).
+- **Evidence:** `verify_claims.py` output; artifact zip with checksum manifest.
+- **Done when:** all checks pass on a clean checkout; `artifact check` passes.
+- **Files it may change (scope):** `experiments/t7_2/**`
+
+### Reviewer comment to task map
+
+| comment | task |
+|---|---|
+| N.1 novelty | T1.1, T2.1, T3.1, T4.2, T5.1 |
+| R1.1, R2.1, R2.2 relevance rule | T0.2 (external labels), T6.1 |
+| R1.2, R1.10, R2.3, R3.9 usefulness, hard negatives, judges | T6.1, T4.1 |
+| R1.3, R2.8 real data | T0.1 |
+| R1.5 related systems | T7.1 |
+| R1.7 missing metadata | T0.1 datasheet |
+| R1.9, R3.1, R3.2, R3.12, R3.13 artifact and rigor | T7.2 |
+| R2.6, R2.9 confidence / gate definition | T5.1 |
+| R1.4, R1.6, R1.8, R1.11, R2.4, R2.5, R2.7, R3.3-R3.8, R3.10, R3.11 | dropped claims or writing; answered in the response letter (stage 4) |
 
 ## 9. Venue and timeline
 

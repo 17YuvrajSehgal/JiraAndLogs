@@ -73,6 +73,16 @@ None.
   - option **No**: one uniform set for all RQs; loses ~10K reports and 104 late cases
   _Recommendation:_ Yes for RQ1/RQ2, because commercial-product trackers are the closest thing to industry incidents in the data, and the RQs do not need code.
   _Deferred. Default for now:_ Include them in RQ1/RQ2, report them as a separate group.
+- **Q-017** (needs: owner; asked 2026-11-28 by claude)
+  Should the 'at least 45% of reports linked to a fix commit' rule apply to ALL projects, including Qt (about 16% linked), Qt Creator (15%), Fabric (44.6%) and Axis2 (44.7%)?
+  _Why it matters:_ The rule was applied only to the 21 new projects when we chose them. A reviewer will ask why low-linkage projects like Qt stay in while Mesos (21%) and Sqoop (39%) were dropped. Low linkage means the reports we keep may be a biased subset (only the ones whose commits happen to name the key).
+  _What was found:_ T0.1 miner funnel (experiments/t0_1/benchmark/datasheet.json): Qt QTBUG 7,412 eligible reports, about 1,170 linked across 5 module repos (16%); Qt Creator 230 of 1,508 (15%); Fabric 437 of 979 (44.6%); Axis2 381 of 853 (44.7%). All other projects are above 45% (lowest: Beam 55%). The Critic flagged this as the first thing a reviewer would attack.
+  _Where it comes from:_ [experiments/t0_1/benchmark/datasheet.json](experiments/t0_1/benchmark/datasheet.json); [docs/dataset-study-2026-11-28.md](docs/dataset-study-2026-11-28.md)
+  - option **One rule for all**: drop Qt (5 modules), Qt Creator, Fabric, Axis2; loses about 1,550 reports (3%) and the main C++ GUI project; clean and easy to defend
+  - option **Keep them as a separate low-linkage group**: report results with and without them; more work in every table
+  - option **Keep as is**: risk of a reviewer complaint about inconsistent rules
+  _Recommendation:_ One rule for all, because it costs only about 3% of reports and removes an easy attack; C/C++ diversity stays through MariaDB, MongoDB, WiredTiger, Impala, Traffic Server and DAOS.
+  _Deferred. Default for now:_ Keep all projects in the files, store each project's linkage rate, and apply the rule as a filter later, so either answer works without re-mining.
 
 ## Answered or skipped (newest first)
 

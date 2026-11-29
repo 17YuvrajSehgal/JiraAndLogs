@@ -42,3 +42,8 @@ One line per entry. Read this first, then open only the entries you need.
 - [0038](0038-2026-11-28-plan-md-draft-2-have-we-seen-this-before-rq1-rq6-o.md) 2026-11-28 · decision · PLAN.md draft 2: 'Have we seen this before?' (RQ1-RQ6 on ~52 real projects, ground truth from links and git)
 - [0039](0039-2026-11-28-g1-approved.md) 2026-11-28 · gate · G1 approved
 - [0040](0040-2026-11-28-moved-to-stage-2-scope.md) 2026-11-28 · stage · moved to stage 2 Scope
+- [0041](0041-2026-11-28-g2-approved.md) 2026-11-28 · gate · G2 approved
+- [0042](0042-2026-11-28-moved-to-stage-3-execute.md) 2026-11-28 · stage · moved to stage 3 Execute
+- [0043](0043-2026-11-28-t0-1-benchmark-mined-47-161-reports-in-53-repos-67.md) 2026-11-28 · note · T0.1 benchmark mined: 47,161 reports in 53 repos, 676,021 memory issues; integrity check 0 failures
+- [0044](0044-2026-11-28-t0-1-critic-review-checks-b-c-could-not-fail-reuse.md) 2026-11-28 · lesson · T0.1 critic review: checks (b),(c) could not fail; reused Jira keys across trackers, NaN uncertainty and final-resolution memory fixed; full re-mine (run 3) started
+- [0045](0045-2026-11-29-t0-1-run-3-done-45-955-reports-676-021-memory-issu.md) 2026-11-29 · note · T0.1 run 3 done: 45,955 reports, 676,021 memory issues, all checks 0 failures

@@ -422,5 +422,41 @@
     ],
     "recommend": "Yes for RQ1/RQ2, because commercial-product trackers are the closest thing to industry incidents in the data, and the RQs do not need code.",
     "after": ""
+  },
+  {
+    "id": "Q-017",
+    "text": "Should the 'at least 45% of reports linked to a fix commit' rule apply to ALL projects, including Qt (about 16% linked), Qt Creator (15%), Fabric (44.6%) and Axis2 (44.7%)?",
+    "blocking": false,
+    "needs": "owner",
+    "context": "The rule was applied only to the 21 new projects when we chose them. A reviewer will ask why low-linkage projects like Qt stay in while Mesos (21%) and Sqoop (39%) were dropped. Low linkage means the reports we keep may be a biased subset (only the ones whose commits happen to name the key).",
+    "status": "open",
+    "asked_at": "2026-11-28T23:27-05:00",
+    "asked_by": "claude",
+    "answer": "",
+    "answered_by": "",
+    "answered_at": "",
+    "issue": null,
+    "default": "Keep all projects in the files, store each project's linkage rate, and apply the rule as a filter later, so either answer works without re-mining.",
+    "found": "T0.1 miner funnel (experiments/t0_1/benchmark/datasheet.json): Qt QTBUG 7,412 eligible reports, about 1,170 linked across 5 module repos (16%); Qt Creator 230 of 1,508 (15%); Fabric 437 of 979 (44.6%); Axis2 381 of 853 (44.7%). All other projects are above 45% (lowest: Beam 55%). The Critic flagged this as the first thing a reviewer would attack.",
+    "sources": [
+      "experiments/t0_1/benchmark/datasheet.json",
+      "docs/dataset-study-2026-11-28.md"
+    ],
+    "options": [
+      {
+        "label": "One rule for all",
+        "tradeoff": "drop Qt (5 modules), Qt Creator, Fabric, Axis2; loses about 1,550 reports (3%) and the main C++ GUI project; clean and easy to defend"
+      },
+      {
+        "label": "Keep them as a separate low-linkage group",
+        "tradeoff": "report results with and without them; more work in every table"
+      },
+      {
+        "label": "Keep as is",
+        "tradeoff": "risk of a reviewer complaint about inconsistent rules"
+      }
+    ],
+    "recommend": "One rule for all, because it costs only about 3% of reports and removes an easy attack; C/C++ diversity stays through MariaDB, MongoDB, WiredTiger, Impala, Traffic Server and DAOS.",
+    "after": ""
   }
 ]

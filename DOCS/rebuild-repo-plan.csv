@@ -1,0 +1,76 @@
+project,eligible,linked_earlier,late_gt7d,regression_link,repo,status
+QTBUG,7404,305,93,0,qt/qtbase + 6 modules,have
+SERVER,5925,686,111,0,mongodb/mongo,have
+AMBARI,5511,70,6,11,apache/ambari,have
+HIVE,5484,776,159,97,apache/hive,have
+HBASE,5081,481,68,108,apache/hbase,have
+SAK,3421,589,1,0,sakaiproject/sakai,have
+MDEV,3004,454,80,0,MariaDB/server,have
+JBIDE,2841,215,18,0,jbosstools/* (many repos),multi
+HDFS,2482,600,107,220,apache/hadoop,have
+JBEAP,2373,353,28,0,JBoss EAP product tracker,closed
+HADOOP,2344,483,61,190,apache/hadoop,have
+SPARK,2305,169,25,7,apache/spark,have
+ENTESB,2202,125,33,0,Red Hat Fuse (many repos),multi
+CASSANDRA,2106,156,51,37,apache/cassandra,have
+FLINK,2070,147,25,5,apache/flink,have
+YARN,1836,339,63,145,apache/hadoop,have
+GROOVY,1603,32,8,2,apache/groovy,have
+WFLY,1594,115,19,0,wildfly/wildfly,have
+JRASERVER,1560,121,4,5,Atlassian Jira (closed),closed
+ISPN,1537,107,21,0,infinispan/infinispan,have
+FLEX,1526,2,2,0,apache/flex-sdk,clone
+QTCREATORBUG,1504,54,15,0,qt-creator/qt-creator,have
+CONFSERVER,1493,115,8,6,Atlassian Confluence (closed),closed
+IMPALA,1493,124,26,58,apache/impala,have
+GEODE,1375,17,8,0,apache/geode,have
+IGNITE,1237,84,15,5,apache/ignite,have
+CAMEL,1193,49,6,10,apache/camel,have
+DERBY,1187,151,48,16,apache/derby,have
+NEXUS,1173,99,15,0,sonatype/nexus-public (partial source),check
+KAFKA,1157,39,12,1,apache/kafka,have
+SOLR,1110,145,24,37,apache/solr (+ apache/lucene-solr for old issues),have
+BAM,1060,54,16,2,Atlassian Bamboo (closed),closed
+DRILL,1036,31,4,0,apache/drill,have
+MAPREDUCE,1023,164,20,71,apache/hadoop,have
+PHOENIX,1002,67,4,8,apache/phoenix,have
+FAB,976,28,4,0,hyperledger/fabric,clone
+CB,967,39,8,6,apache/cordova-* (many repos),multi
+KEYCLOAK,933,104,23,0,keycloak/keycloak,have
+AMQ,930,48,12,9,apache/activemq,clone
+MC,925,107,20,0,Minecraft (closed),closed
+BEAM,917,24,4,0,apache/beam,have
+PDFBOX,889,67,5,4,apache/pdfbox,have
+BCLOUD,876,1,1,0,Bitbucket Cloud (closed),closed
+QPID,864,19,6,2,apache/qpid-* (many repos),multi
+PIG,863,65,9,29,apache/pig,have
+MESOS,858,49,12,5,apache/mesos,clone
+AXIS2,852,13,3,0,apache/axis-axis2-java-core,clone
+ARROW,849,6,1,0,apache/arrow,clone
+HARMONY,844,36,4,0,"apache/harmony (retired, svn mirror)",check
+DAOS,829,12,0,0,daos-stack/daos,clone
+HDDS,819,34,2,5,apache/ozone,clone
+AS7,814,31,4,0,wildfly/wildfly (AS7 history),check
+JBAS,759,32,10,0,old JBoss AS (svn era),check
+INFRA,751,32,2,1,Apache infrastructure (not code),closed
+TEIID,748,31,9,0,teiid/teiid,clone
+NIFI,741,54,12,2,apache/nifi,clone
+WT,736,108,20,0,wiredtiger/wiredtiger,clone
+SLING,736,86,9,16,apache/sling-* (many repos),multi
+OOZIE,736,103,13,48,apache/oozie,clone
+OFBIZ,721,47,15,28,apache/ofbiz-framework,clone
+RTFACT,708,49,14,0,JFrog Artifactory (mostly closed),closed
+KARAF,658,21,7,1,apache/karaf,clone
+OAK,649,122,9,27,apache/jackrabbit-oak,clone
+CXF,642,24,1,2,apache/cxf,clone
+SPR,626,25,8,0,spring-projects/spring-framework,clone
+FELIX,616,19,5,5,apache/felix-dev,clone
+LUCENE,602,26,7,5,apache/lucene,clone
+JBPAPP,589,74,9,0,JBoss EAP product tracker (old),closed
+WICKET,577,43,5,18,apache/wicket,clone
+JBPM,568,23,2,0,kiegroup/jbpm,clone
+TS,556,43,9,7,apache/trafficserver,clone
+DROOLS,526,18,3,0,kiegroup/drools,clone
+TUSCANY,519,5,1,0,apache/tuscany-sca-2.x,check
+WFCORE,515,41,3,0,wildfly/wildfly-core,clone
+RHBPMS,501,8,2,0,Red Hat BPM product,closed

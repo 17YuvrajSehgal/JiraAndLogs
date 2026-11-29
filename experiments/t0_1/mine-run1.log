@@ -1,0 +1,257 @@
+[22:32:38] skip pool kafka (done)
+[22:32:53]   file lists: 2528 cached, 0 to fetch
+[22:33:36] mariadb: 1715 reports  {'eligible_reports': 3004, 'no_fix_commit': 955, 'linked': 2049, 'no_source_gold': 333, 'gold_over_50_files': 1, 'final_reports': 1715}
+[22:33:43]   file lists: 9923 cached, 132 to fetch
+[22:33:43] pool mariadb: {'tracker_issues': 22437, 'resolved': 16064, 'memory_rows': 16064, 'with_fix_commits': 7596, 'with_gold': 6299, 'dup_cluster_keys': 2131}
+[22:33:43] pool mariadb done in 65s
+[22:33:53]   file lists: 6957 cached, 0 to fetch
+[22:37:43] mongodb: 3643 reports  {'eligible_reports': 6423, 'no_fix_commit': 1140, 'over_10_fix_commits': 20, 'linked': 5263, 'no_source_gold': 1609, 'gold_over_50_files': 11, 'final_reports': 3643}
+[22:37:56]   file lists: 39074 cached, 602 to fetch
+[22:37:58] pool mongodb: {'tracker_issues': 58928, 'resolved': 52972, 'memory_rows': 52972, 'with_fix_commits': 30148, 'with_gold': 20334, 'dup_cluster_keys': 9080}
+[22:37:58] pool mongodb done in 255s
+[22:38:09]   file lists: 6011 cached, 0 to fetch
+[22:40:24] hive: 4732 reports  {'eligible_reports': 5951, 'no_fix_commit': 298, 'linked': 5653, 'no_source_gold': 901, 'gold_over_50_files': 20, 'final_reports': 4732}
+[22:40:25]   file lists: 127 cached, 0 to fetch
+[22:40:25] pool hive: {'tracker_issues': 340, 'resolved': 238, 'memory_rows': 238, 'with_fix_commits': 118, 'with_gold': 89, 'dup_cluster_keys': 7}
+[22:40:25] pool hive done in 146s
+[22:40:35]   file lists: 6645 cached, 0 to fetch
+[22:46:04] hadoop: 4400 reports  {'eligible_reports': 7864, 'no_fix_commit': 1654, 'linked': 6210, 'no_source_gold': 1809, 'gold_over_50_files': 1, 'final_reports': 4400}
+[22:46:13]   file lists: 22728 cached, 90 to fetch
+[22:46:14] pool hadoop: {'tracker_issues': 49201, 'resolved': 38740, 'memory_rows': 38740, 'with_fix_commits': 21113, 'with_gold': 15159, 'dup_cluster_keys': 4707}
+[22:46:14] pool hadoop done in 349s
+[22:46:20]   file lists: 5272 cached, 0 to fetch
+[22:47:10] hbase: 3252 reports  {'eligible_reports': 5223, 'no_fix_commit': 700, 'linked': 4523, 'no_source_gold': 1261, 'gold_over_50_files': 10, 'final_reports': 3252}
+[22:47:14]   file lists: 16886 cached, 188 to fetch
+[22:47:15] pool hbase: {'tracker_issues': 26421, 'resolved': 22774, 'memory_rows': 22774, 'with_fix_commits': 14569, 'with_gold': 9933, 'dup_cluster_keys': 774}
+[22:47:15] pool hbase done in 61s
+[22:47:19]   file lists: 6666 cached, 0 to fetch
+[22:49:48] ambari: 3290 reports  {'eligible_reports': 6000, 'no_fix_commit': 340, 'over_10_fix_commits': 2, 'linked': 5658, 'no_source_gold': 2361, 'gold_over_50_files': 7, 'final_reports': 3290}
+[22:49:51]   file lists: 22619 cached, 272 to fetch
+[22:49:52] pool ambari: {'tracker_issues': 25384, 'resolved': 23305, 'memory_rows': 23305, 'with_fix_commits': 20196, 'with_gold': 9058, 'dup_cluster_keys': 649}
+[22:49:52] pool ambari done in 157s
+[22:49:55]   file lists: 2090 cached, 0 to fetch
+[22:50:06] cassandra: 1421 reports  {'eligible_reports': 2118, 'no_fix_commit': 403, 'over_10_fix_commits': 1, 'linked': 1714, 'no_source_gold': 293, 'final_reports': 1421}
+[22:50:09]   file lists: 9934 cached, 70 to fetch
+[22:50:09] pool cassandra: {'tracker_issues': 17115, 'resolved': 14816, 'memory_rows': 14816, 'with_fix_commits': 8151, 'with_gold': 6588, 'dup_cluster_keys': 1790}
+[22:50:09] pool cassandra done in 17s
+[22:50:11]   file lists: 2911 cached, 0 to fetch
+[22:50:46] sakai: 1440 reports  {'eligible_reports': 3421, 'no_fix_commit': 1350, 'over_10_fix_commits': 14, 'linked': 2057, 'no_source_gold': 615, 'gold_over_50_files': 2, 'final_reports': 1440}
+[22:50:50]   file lists: 20753 cached, 470 to fetch
+[22:50:51] pool sakai: {'tracker_issues': 43351, 'resolved': 39086, 'memory_rows': 39086, 'with_fix_commits': 15474, 'with_gold': 8630, 'dup_cluster_keys': 3113}
+[22:50:51] pool sakai done in 42s
+[22:50:55]   file lists: 2196 cached, 0 to fetch
+[22:51:30] spark: 1566 reports  {'eligible_reports': 2315, 'no_fix_commit': 330, 'linked': 1985, 'no_source_gold': 419, 'final_reports': 1566}
+[22:51:34]   file lists: 22963 cached, 297 to fetch
+[22:51:35] pool spark: {'tracker_issues': 37443, 'resolved': 35034, 'memory_rows': 35034, 'with_fix_commits': 20684, 'with_gold': 15250, 'dup_cluster_keys': 3876}
+[22:51:35] pool spark done in 44s
+[22:51:38]   file lists: 2130 cached, 0 to fetch
+[22:53:01] flink: 1085 reports  {'eligible_reports': 2076, 'no_fix_commit': 358, 'over_10_fix_commits': 1, 'linked': 1717, 'no_source_gold': 632, 'final_reports': 1085}
+[22:53:04]   file lists: 15462 cached, 1430 to fetch
+[22:53:06] pool flink: {'tracker_issues': 25492, 'resolved': 21398, 'memory_rows': 21398, 'with_fix_commits': 13015, 'with_gold': 8833, 'dup_cluster_keys': 2129}
+[22:53:06] pool flink done in 91s
+[22:53:08]   file lists: 1436 cached, 0 to fetch
+[22:53:18] groovy: 1007 reports  {'eligible_reports': 1604, 'no_fix_commit': 487, 'linked': 1117, 'no_source_gold': 110, 'final_reports': 1007}
+[22:53:20]   file lists: 6617 cached, 87 to fetch
+[22:53:20] pool groovy: {'tracker_issues': 10187, 'resolved': 8898, 'memory_rows': 8898, 'with_fix_commits': 5110, 'with_gold': 4229, 'dup_cluster_keys': 418}
+[22:53:20] pool groovy done in 13s
+[22:53:23]   file lists: 1537 cached, 0 to fetch
+[22:54:18] camel: 870 reports  {'eligible_reports': 1203, 'no_fix_commit': 169, 'over_10_fix_commits': 3, 'linked': 1031, 'no_source_gold': 158, 'gold_over_50_files': 3, 'final_reports': 870}
+[22:54:20]   file lists: 20414 cached, 528 to fetch
+[22:54:22] pool camel: {'tracker_issues': 17391, 'resolved': 16716, 'memory_rows': 16716, 'with_fix_commits': 12434, 'with_gold': 10011, 'dup_cluster_keys': 288}
+[22:54:22] pool camel done in 62s
+[22:54:23]   file lists: 1113 cached, 0 to fetch
+[22:54:32] phoenix: 804 reports  {'eligible_reports': 1062, 'no_fix_commit': 131, 'linked': 931, 'no_source_gold': 126, 'gold_over_50_files': 1, 'final_reports': 804}
+[22:54:33]   file lists: 3114 cached, 94 to fetch
+[22:54:33] pool phoenix: {'tracker_issues': 6593, 'resolved': 5012, 'memory_rows': 5012, 'with_fix_commits': 2631, 'with_gold': 2210, 'dup_cluster_keys': 220}
+[22:54:33] pool phoenix done in 11s
+[22:54:34]   file lists: 1290 cached, 0 to fetch
+[22:54:41] impala: 776 reports  {'eligible_reports': 1493, 'no_fix_commit': 292, 'linked': 1201, 'no_source_gold': 425, 'final_reports': 776}
+[22:54:43]   file lists: 5870 cached, 105 to fetch
+[22:54:43] pool impala: {'tracker_issues': 11031, 'resolved': 8869, 'memory_rows': 8869, 'with_fix_commits': 5346, 'with_gold': 3648, 'dup_cluster_keys': 855}
+[22:54:43] pool impala done in 10s
+[22:54:44]   file lists: 1723 cached, 0 to fetch
+[22:55:12] infinispan: 863 reports  {'eligible_reports': 1547, 'no_fix_commit': 231, 'linked': 1316, 'no_source_gold': 452, 'gold_over_50_files': 1, 'final_reports': 863}
+[22:55:13]   file lists: 9955 cached, 78 to fetch
+[22:55:13] pool infinispan: {'tracker_issues': 12829, 'resolved': 11012, 'memory_rows': 11012, 'with_fix_commits': 7598, 'with_gold': 5110, 'dup_cluster_keys': 567}
+[22:55:13] pool infinispan done in 31s
+[22:55:15]   file lists: 1079 cached, 0 to fetch
+[22:55:52] ignite: 695 reports  {'eligible_reports': 1244, 'no_fix_commit': 289, 'over_10_fix_commits': 1, 'linked': 954, 'no_source_gold': 255, 'gold_over_50_files': 4, 'final_reports': 695}
+[22:55:54]   file lists: 7508 cached, 120 to fetch
+[22:55:54] pool ignite: {'tracker_issues': 16194, 'resolved': 11949, 'memory_rows': 11949, 'with_fix_commits': 6300, 'with_gold': 4273, 'dup_cluster_keys': 905}
+[22:55:54] pool ignite done in 41s
+[22:55:56]   file lists: 1266 cached, 0 to fetch
+[22:56:26] wildfly: 725 reports  {'eligible_reports': 1605, 'no_fix_commit': 543, 'linked': 1062, 'no_source_gold': 336, 'gold_over_50_files': 1, 'final_reports': 725}
+[22:56:28]   file lists: 8679 cached, 54 to fetch
+[22:56:28] pool wildfly: {'tracker_issues': 12984, 'resolved': 11679, 'memory_rows': 11679, 'with_fix_commits': 7070, 'with_gold': 3587, 'dup_cluster_keys': 521}
+[22:56:28] pool wildfly done in 34s
+[22:56:29]   file lists: 1309 cached, 0 to fetch
+[22:56:35] pdfbox: 713 reports  {'eligible_reports': 890, 'no_fix_commit': 154, 'over_10_fix_commits': 4, 'linked': 732, 'no_source_gold': 19, 'final_reports': 713}
+[22:56:36]   file lists: 4776 cached, 53 to fetch
+[22:56:36] pool pdfbox: {'tracker_issues': 5347, 'resolved': 4959, 'memory_rows': 4959, 'with_fix_commits': 2714, 'with_gold': 2555, 'dup_cluster_keys': 562}
+[22:56:36] pool pdfbox done in 8s
+[22:56:37]   file lists: 1492 cached, 0 to fetch
+[22:56:48] derby: 677 reports  {'eligible_reports': 1192, 'no_fix_commit': 168, 'over_10_fix_commits': 5, 'linked': 1019, 'no_source_gold': 342, 'final_reports': 677}
+[22:56:49]   file lists: 5520 cached, 95 to fetch
+[22:56:49] pool derby: {'tracker_issues': 7123, 'resolved': 5817, 'memory_rows': 5817, 'with_fix_commits': 3479, 'with_gold': 2177, 'dup_cluster_keys': 453}
+[22:56:49] pool derby done in 13s
+[22:56:51]   file lists: 1550 cached, 0 to fetch
+[22:57:14] solr: 757 reports  {'eligible_reports': 1124, 'no_fix_commit': 150, 'over_10_fix_commits': 3, 'linked': 971, 'no_source_gold': 213, 'gold_over_50_files': 1, 'final_reports': 757}
+[22:57:16]   file lists: 11192 cached, 701 to fetch
+[22:57:17] pool solr: {'tracker_issues': 15704, 'resolved': 11785, 'memory_rows': 11785, 'with_fix_commits': 7605, 'with_gold': 5736, 'dup_cluster_keys': 1136}
+[22:57:17] pool solr done in 28s
+[22:57:18]   file lists: 858 cached, 0 to fetch
+[22:57:22] pig: 611 reports  {'eligible_reports': 874, 'no_fix_commit': 122, 'linked': 752, 'no_source_gold': 138, 'gold_over_50_files': 3, 'final_reports': 611}
+[22:57:23]   file lists: 3331 cached, 16 to fetch
+[22:57:23] pool pig: {'tracker_issues': 5338, 'resolved': 4305, 'memory_rows': 4305, 'with_fix_commits': 2798, 'with_gold': 2020, 'dup_cluster_keys': 210}
+[22:57:23] pool pig done in 6s
+[22:57:24]   file lists: 1444 cached, 0 to fetch
+[22:57:56] geode: 630 reports  {'eligible_reports': 1380, 'no_fix_commit': 283, 'over_10_fix_commits': 2, 'linked': 1095, 'no_source_gold': 461, 'gold_over_50_files': 4, 'final_reports': 630}
+[22:57:57]   file lists: 7144 cached, 223 to fetch
+[22:57:58] pool geode: {'tracker_issues': 9905, 'resolved': 8052, 'memory_rows': 8052, 'with_fix_commits': 5326, 'with_gold': 3196, 'dup_cluster_keys': 571}
+[22:57:58] pool geode done in 35s
+[22:57:59]   file lists: 715 cached, 0 to fetch
+[22:58:07] drill: 536 reports  {'eligible_reports': 1046, 'no_fix_commit': 375, 'linked': 671, 'no_source_gold': 132, 'gold_over_50_files': 3, 'final_reports': 536}
+[22:58:09]   file lists: 3426 cached, 30 to fetch
+[22:58:09] pool drill: {'tracker_issues': 8069, 'resolved': 5378, 'memory_rows': 5378, 'with_fix_commits': 3194, 'with_gold': 2523, 'dup_cluster_keys': 562}
+[22:58:09] pool drill done in 11s
+[22:58:10]   file lists: 728 cached, 0 to fetch
+[22:58:23] keycloak: 431 reports  {'eligible_reports': 940, 'no_fix_commit': 294, 'linked': 646, 'no_source_gold': 214, 'gold_over_50_files': 1, 'final_reports': 431}
+[22:58:24]   file lists: 6138 cached, 66 to fetch
+[22:58:24] pool keycloak: {'tracker_issues': 15564, 'resolved': 14556, 'memory_rows': 14556, 'with_fix_commits': 5109, 'with_gold': 2937, 'dup_cluster_keys': 1167}
+[22:58:24] pool keycloak done in 15s
+[22:58:26]   file lists: 655 cached, 0 to fetch
+[22:58:37] beam: 316 reports  {'eligible_reports': 923, 'no_fix_commit': 413, 'linked': 510, 'no_source_gold': 193, 'gold_over_50_files': 1, 'final_reports': 316}
+[22:58:40]   file lists: 6314 cached, 204 to fetch
+[22:58:41] pool beam: {'tracker_issues': 13597, 'resolved': 9189, 'memory_rows': 9189, 'with_fix_commits': 4660, 'with_gold': 3068, 'dup_cluster_keys': 632}
+[22:58:41] pool beam done in 16s
+[22:58:46]   file lists: 740 cached, 0 to fetch
+[22:59:04] qt: 453 reports  {'eligible_reports': 7412, 'no_fix_commit': 6699, 'fix_in_several_repos': 6, 'linked': 707, 'no_source_gold': 254, 'final_reports': 453}
+[22:59:04]   file lists: 3 cached, 274 to fetch
+[22:59:08] qt-qtdeclarative: 212 reports  {'eligible_reports': 7412, 'no_fix_commit': 7074, 'fix_in_several_repos': 68, 'linked': 270, 'no_source_gold': 58, 'final_reports': 212}
+[22:59:08]   file lists: 1 cached, 54 to fetch
+[22:59:08] qt-qttools: 42 reports  {'eligible_reports': 7412, 'no_fix_commit': 7357, 'fix_in_several_repos': 1, 'linked': 54, 'no_source_gold': 12, 'final_reports': 42}
+[22:59:09]   file lists: 1 cached, 51 to fetch
+[22:59:09] qt-qtmultimedia: 37 reports  {'eligible_reports': 7412, 'no_fix_commit': 7363, 'fix_in_several_repos': 1, 'linked': 48, 'no_source_gold': 11, 'final_reports': 37}
+[22:59:10]   file lists: 5 cached, 89 to fetch
+[22:59:10] qt-qtwebengine: 44 reports  {'eligible_reports': 7412, 'no_fix_commit': 7321, 'linked': 91, 'no_source_gold': 47, 'final_reports': 44}
+[22:59:10]   file lists: 0 cached, 0 to fetch
+[22:59:10] qt-qtquickcontrols2: 0 reports  {'eligible_reports': 7412, 'no_fix_commit': 7350, 'fix_in_several_repos': 62, 'linked': 0, 'final_reports': 0}
+[22:59:18]   file lists: 3135 cached, 41 to fetch
+[22:59:18]   file lists: 311 cached, 722 to fetch
+[22:59:18]   file lists: 63 cached, 255 to fetch
+[22:59:19]   file lists: 57 cached, 157 to fetch
+[22:59:19]   file lists: 110 cached, 244 to fetch
+[22:59:19]   file lists: 0 cached, 0 to fetch
+[22:59:19] pool qt: {'tracker_issues': 97172, 'resolved': 77520, 'fix_in_several_repos': 211, 'memory_rows': 77520, 'with_fix_commits': 4953, 'with_gold': 3837, 'dup_cluster_keys': 5395}
+[22:59:19] pool qt done in 39s
+[22:59:22]   file lists: 6 cached, 232 to fetch
+[22:59:27] qtcreator: 194 reports  {'eligible_reports': 1508, 'no_fix_commit': 1278, 'linked': 230, 'no_source_gold': 36, 'final_reports': 194}
+[22:59:29]   file lists: 317 cached, 1366 to fetch
+[22:59:31] pool qtcreator: {'tracker_issues': 25249, 'resolved': 21976, 'memory_rows': 21976, 'with_fix_commits': 1647, 'with_gold': 1424, 'dup_cluster_keys': 1533}
+[22:59:31] pool qtcreator done in 11s
+[22:59:32]   file lists: 0 cached, 477 to fetch
+[22:59:37] fabric: 267 reports  {'eligible_reports': 979, 'no_fix_commit': 542, 'over_10_fix_commits': 1, 'linked': 436, 'no_source_gold': 168, 'gold_over_50_files': 1, 'final_reports': 267}
+[22:59:38]   file lists: 507 cached, 4759 to fetch
+[22:59:41] pool fabric: {'tracker_issues': 13926, 'resolved': 13245, 'memory_rows': 13245, 'with_fix_commits': 4786, 'with_gold': 3084, 'dup_cluster_keys': 810}
+[22:59:41] pool fabric done in 10s
+[22:59:41]   file lists: 9 cached, 936 to fetch
+[22:59:51] activemq: 538 reports  {'eligible_reports': 934, 'no_fix_commit': 287, 'over_10_fix_commits': 2, 'linked': 645, 'no_source_gold': 107, 'final_reports': 538}
+[22:59:52]   file lists: 1075 cached, 4176 to fetch
+[22:59:54] pool activemq: {'tracker_issues': 7540, 'resolved': 6740, 'memory_rows': 6740, 'with_fix_commits': 3694, 'with_gold': 2769, 'dup_cluster_keys': 359}
+[22:59:54] pool activemq done in 13s
+[22:59:55]   file lists: 6 cached, 460 to fetch
+[22:59:59] axis2: 305 reports  {'eligible_reports': 853, 'no_fix_commit': 472, 'linked': 381, 'no_source_gold': 75, 'gold_over_50_files': 1, 'final_reports': 305}
+[23:00:00]   file lists: 547 cached, 1950 to fetch
+[23:00:01] pool axis2: {'tracker_issues': 5918, 'resolved': 5227, 'memory_rows': 5227, 'with_fix_commits': 2079, 'with_gold': 1634, 'dup_cluster_keys': 193}
+[23:00:01] pool axis2 done in 7s
+[23:00:02]   file lists: 1 cached, 761 to fetch
+[23:00:08] arrow: 474 reports  {'eligible_reports': 850, 'no_fix_commit': 109, 'linked': 741, 'no_source_gold': 267, 'final_reports': 474}
+[23:00:10]   file lists: 799 cached, 8985 to fetch
+[23:00:15] pool arrow: {'tracker_issues': 15128, 'resolved': 12866, 'memory_rows': 12866, 'with_fix_commits': 9621, 'with_gold': 6643, 'dup_cluster_keys': 668}
+[23:00:15] pool arrow done in 14s
+[23:00:16]   file lists: 0 cached, 662 to fetch
+[23:00:19] daos: 357 reports  {'eligible_reports': 831, 'no_fix_commit': 309, 'over_10_fix_commits': 1, 'linked': 521, 'no_source_gold': 164, 'final_reports': 357}
+[23:00:20]   file lists: 670 cached, 4037 to fetch
+[23:00:23] pool daos: {'tracker_issues': 8533, 'resolved': 7601, 'memory_rows': 7601, 'with_fix_commits': 3449, 'with_gold': 2328, 'dup_cluster_keys': 468}
+[23:00:23] pool daos done in 8s
+[23:00:23]   file lists: 3 cached, 813 to fetch
+[23:00:31] ozone: 520 reports  {'eligible_reports': 836, 'no_fix_commit': 51, 'linked': 785, 'no_source_gold': 265, 'final_reports': 520}
+[23:00:31]   file lists: 844 cached, 3128 to fetch
+[23:00:33] pool ozone: {'tracker_issues': 6121, 'resolved': 4813, 'memory_rows': 4813, 'with_fix_commits': 3834, 'with_gold': 2664, 'dup_cluster_keys': 352}
+[23:00:33] pool ozone done in 11s
+[23:00:34]   file lists: 30 cached, 729 to fetch
+[23:00:41] teiid: 541 reports  {'eligible_reports': 750, 'no_fix_commit': 165, 'over_10_fix_commits': 1, 'linked': 584, 'no_source_gold': 43, 'final_reports': 541}
+[23:00:42]   file lists: 1199 cached, 4426 to fetch
+[23:00:45] pool teiid: {'tracker_issues': 5769, 'resolved': 5683, 'memory_rows': 5683, 'with_fix_commits': 3614, 'with_gold': 3271, 'dup_cluster_keys': 48}
+[23:00:45] pool teiid done in 11s
+[23:00:46]   file lists: 9 cached, 761 to fetch
+[23:01:06] nifi: 540 reports  {'eligible_reports': 750, 'no_fix_commit': 82, 'over_10_fix_commits': 1, 'linked': 667, 'no_source_gold': 125, 'gold_over_50_files': 2, 'final_reports': 540}
+[23:01:07]   file lists: 953 cached, 4994 to fetch
+[23:01:10] pool nifi: {'tracker_issues': 9499, 'resolved': 6526, 'memory_rows': 6526, 'with_fix_commits': 4988, 'with_gold': 3514, 'dup_cluster_keys': 544}
+[23:01:10] pool nifi done in 25s
+[23:01:12]   file lists: 4 cached, 863 to fetch
+[23:01:14] wiredtiger: 476 reports  {'eligible_reports': 739, 'no_fix_commit': 77, 'over_10_fix_commits': 4, 'linked': 658, 'no_source_gold': 180, 'gold_over_50_files': 2, 'final_reports': 476}
+[23:01:15]   file lists: 880 cached, 3767 to fetch
+[23:01:17] pool wiredtiger: {'tracker_issues': 8325, 'resolved': 7499, 'memory_rows': 7499, 'with_fix_commits': 3723, 'with_gold': 2578, 'dup_cluster_keys': 1038}
+[23:01:17] pool wiredtiger done in 7s
+[23:01:18]   file lists: 2 cached, 836 to fetch
+[23:01:22] oozie: 500 reports  {'eligible_reports': 782, 'no_fix_commit': 43, 'linked': 739, 'no_source_gold': 234, 'gold_over_50_files': 5, 'final_reports': 500}
+[23:01:23]   file lists: 864 cached, 1130 to fetch
+[23:01:23] pool oozie: {'tracker_issues': 3646, 'resolved': 2737, 'memory_rows': 2737, 'with_fix_commits': 1782, 'with_gold': 1126, 'dup_cluster_keys': 211}
+[23:01:23] pool oozie done in 6s
+[23:01:24]   file lists: 6 cached, 663 to fetch
+[23:01:30] ofbiz: 255 reports  {'eligible_reports': 727, 'no_fix_commit': 178, 'over_10_fix_commits': 1, 'linked': 548, 'no_source_gold': 293, 'final_reports': 255}
+[23:01:32]   file lists: 985 cached, 7567 to fetch
+[23:01:36] pool ofbiz: {'tracker_issues': 12470, 'resolved': 10955, 'memory_rows': 10955, 'with_fix_commits': 6874, 'with_gold': 2821, 'dup_cluster_keys': 329}
+[23:01:36] pool ofbiz done in 13s
+[23:01:37]   file lists: 4 cached, 488 to fetch
+[23:01:40] karaf: 231 reports  {'eligible_reports': 670, 'no_fix_commit': 297, 'linked': 373, 'no_source_gold': 142, 'final_reports': 231}
+[23:01:40]   file lists: 572 cached, 4232 to fetch
+[23:01:42] pool karaf: {'tracker_issues': 7145, 'resolved': 6540, 'memory_rows': 6540, 'with_fix_commits': 3752, 'with_gold': 1651, 'dup_cluster_keys': 370}
+[23:01:42] pool karaf done in 6s
+[23:01:43]   file lists: 4 cached, 957 to fetch
+[23:01:51] oak: 410 reports  {'eligible_reports': 651, 'over_10_fix_commits': 5, 'no_fix_commit': 89, 'linked': 557, 'no_source_gold': 147, 'final_reports': 410}
+[23:01:52]   file lists: 1111 cached, 9985 to fetch
+[23:01:59] pool oak: {'tracker_issues': 9612, 'resolved': 8810, 'memory_rows': 8810, 'with_fix_commits': 6736, 'with_gold': 5224, 'dup_cluster_keys': 766}
+[23:01:59] pool oak done in 16s
+[23:02:00]   file lists: 4 cached, 627 to fetch
+[23:02:11] cxf: 431 reports  {'eligible_reports': 649, 'no_fix_commit': 178, 'linked': 471, 'no_source_gold': 40, 'final_reports': 431}
+[23:02:12]   file lists: 797 cached, 5505 to fetch
+[23:02:16] pool cxf: {'tracker_issues': 8531, 'resolved': 8083, 'memory_rows': 8083, 'with_fix_commits': 4562, 'with_gold': 4039, 'dup_cluster_keys': 199}
+[23:02:16] pool cxf done in 17s
+[23:02:16]   file lists: 5 cached, 719 to fetch
+[23:02:27] felix: 494 reports  {'eligible_reports': 621, 'no_fix_commit': 97, 'linked': 524, 'no_source_gold': 29, 'gold_over_50_files': 1, 'final_reports': 494}
+[23:02:28]   file lists: 953 cached, 5192 to fetch
+[23:02:31] pool felix: {'tracker_issues': 6392, 'resolved': 5624, 'memory_rows': 5624, 'with_fix_commits': 4268, 'with_gold': 3583, 'dup_cluster_keys': 244}
+[23:02:31] pool felix done in 15s
+[23:02:32]   file lists: 0 cached, 815 to fetch
+[23:02:45] lucene: 420 reports  {'eligible_reports': 610, 'no_fix_commit': 81, 'over_10_fix_commits': 2, 'linked': 527, 'no_source_gold': 106, 'gold_over_50_files': 1, 'final_reports': 420}
+[23:02:46]   file lists: 927 cached, 8494 to fetch
+[23:02:52] pool lucene: {'tracker_issues': 10313, 'resolved': 8442, 'memory_rows': 8442, 'with_fix_commits': 6278, 'with_gold': 5218, 'dup_cluster_keys': 197}
+[23:02:52] pool lucene done in 21s
+[23:02:53]   file lists: 3 cached, 665 to fetch
+[23:02:59] wicket: 390 reports  {'eligible_reports': 577, 'no_fix_commit': 116, 'over_10_fix_commits': 1, 'linked': 460, 'no_source_gold': 69, 'gold_over_50_files': 1, 'final_reports': 390}
+[23:03:00]   file lists: 751 cached, 5279 to fetch
+[23:03:03] pool wicket: {'tracker_issues': 6933, 'resolved': 6806, 'memory_rows': 6806, 'with_fix_commits': 4118, 'with_gold': 3485, 'dup_cluster_keys': 391}
+[23:03:03] pool wicket done in 11s
+[23:03:04]   file lists: 7 cached, 757 to fetch
+[23:03:07] trafficserver: 431 reports  {'eligible_reports': 562, 'no_fix_commit': 67, 'over_10_fix_commits': 1, 'linked': 494, 'no_source_gold': 61, 'gold_over_50_files': 2, 'final_reports': 431}
+[23:03:07]   file lists: 0 cached, 0 to fetch
+[23:03:07] pool trafficserver: {'tracker_issues': 1, 'memory_rows': 0, 'with_fix_commits': 0, 'with_gold': 0, 'dup_cluster_keys': 0}
+[23:03:07] pool trafficserver done in 4s
+[23:03:08]   file lists: 4 cached, 434 to fetch
+[23:03:18] drools: 356 reports  {'eligible_reports': 530, 'no_fix_commit': 146, 'over_10_fix_commits': 1, 'linked': 383, 'no_source_gold': 27, 'final_reports': 356}
+[23:03:18]   file lists: 493 cached, 2245 to fetch
+[23:03:20] pool drools: {'tracker_issues': 6087, 'resolved': 5171, 'memory_rows': 5171, 'with_fix_commits': 2220, 'with_gold': 1940, 'dup_cluster_keys': 203}
+[23:03:20] pool drools done in 13s
+[23:03:21]   file lists: 2 cached, 527 to fetch
+[23:03:29] wildfly-core: 330 reports  {'eligible_reports': 517, 'no_fix_commit': 81, 'linked': 436, 'no_source_gold': 106, 'final_reports': 330}
+[23:03:29]   file lists: 601 cached, 3721 to fetch
+[23:03:31] pool wildfly-core: {'tracker_issues': 5054, 'resolved': 4495, 'memory_rows': 4495, 'with_fix_commits': 3536, 'with_gold': 2037, 'dup_cluster_keys': 275}
+[23:03:31] pool wildfly-core done in 11s
+[23:03:32]   file lists: 2 cached, 476 to fetch
+[23:03:34] thrift: 275 reports  {'eligible_reports': 512, 'no_fix_commit': 96, 'linked': 416, 'no_source_gold': 141, 'final_reports': 275}
+[23:03:35]   file lists: 501 cached, 3280 to fetch
+[23:03:36] pool thrift: {'tracker_issues': 5490, 'resolved': 4686, 'memory_rows': 4686, 'with_fix_commits': 3232, 'with_gold': 2213, 'dup_cluster_keys': 335}
+[23:03:36] pool thrift done in 5s
+[23:03:36] ALL DONE: 54 projects, 47161 reports

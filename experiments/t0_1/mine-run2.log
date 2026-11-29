@@ -1,0 +1,11 @@
+[23:06:28]   file lists: 6011 cached, 0 to fetch
+[23:08:32] hive: 4732 reports  {'eligible_reports': 5951, 'no_fix_commit': 298, 'linked': 5653, 'no_source_gold': 901, 'gold_over_50_files': 20, 'final_reports': 4732}
+[23:08:36]   file lists: 15119 cached, 62 to fetch
+[23:08:37] pool hive: {'tracker_issues': 25731, 'resolved': 18516, 'memory_rows': 18516, 'with_fix_commits': 14176, 'with_gold': 11445, 'dup_cluster_keys': 1630}
+[23:08:37] pool hive done in 131s
+[23:08:37]   file lists: 764 cached, 0 to fetch
+[23:08:39] trafficserver: 431 reports  {'eligible_reports': 562, 'no_fix_commit': 67, 'over_10_fix_commits': 1, 'linked': 494, 'no_source_gold': 61, 'gold_over_50_files': 2, 'final_reports': 431}
+[23:08:40]   file lists: 838 cached, 4235 to fetch
+[23:08:42] pool trafficserver: {'tracker_issues': 5103, 'resolved': 4413, 'memory_rows': 4413, 'with_fix_commits': 3092, 'with_gold': 2646, 'dup_cluster_keys': 408}
+[23:08:42] pool trafficserver done in 6s
+[23:08:42] ALL DONE: 54 projects, 47161 reports

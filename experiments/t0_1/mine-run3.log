@@ -1,0 +1,11 @@
+[23:39:57]   file lists: 906 cached, 0 to fetch
+[23:40:05] kafka: 677 reports  {'eligible_reports': 1149, 'no_fix_commit': 326, 'linked': 823, 'no_source_gold': 146, 'final_reports': 677}
+[23:40:06]   file lists: 5491 cached, 0 to fetch
+[23:40:06] pool kafka: {'tracker_issues': 12312, 'resolved': 8682, 'first_resolution_earlier_than_final': 319, 'no_resolution_in_changelog': 50, 'memory_over_10_fix_commits': 3, 'memory_rows': 8682, 'with_fix_commits': 5002, 'with_gold': 4078, 'dup_cluster_keys': 958}
+[23:40:06] pool kafka done in 10s
+[23:40:11]   file lists: 2528 cached, 0 to fetch
+[23:41:09] mariadb: 1715 reports  {'eligible_reports': 3004, 'no_fix_commit': 955, 'linked': 2049, 'no_source_gold': 333, 'gold_over_50_files': 1, 'final_reports': 1715}
+[23:41:12]   file lists: 10055 cached, 0 to fetch
+[23:41:12] pool mariadb: {'tracker_issues': 22437, 'resolved': 16064, 'first_resolution_earlier_than_final': 680, 'memory_over_10_fix_commits': 25, 'memory_rows': 16064, 'with_fix_commits': 7596, 'with_gold': 6299, 'dup_cluster_keys': 2131}
+[23:41:12] pool mariadb done in 66s
+[23:41:17]   file lists: 6342 cached, 0 to fetch

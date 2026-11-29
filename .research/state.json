@@ -1,18 +1,118 @@
 {
-  "stage": 2,
+  "stage": 3,
   "gates": {
     "G1": {
       "by": "Yuvraj Sehgal",
       "at": "2026-11-28T21:32-05:00",
       "how": "dashboard"
+    },
+    "G2": {
+      "by": "Yuvraj Sehgal",
+      "at": "2026-11-28T22:28-05:00",
+      "how": "typed in chat"
     }
   },
-  "gate_requests": {},
-  "tasks": {},
-  "active": null,
+  "gate_requests": {
+    "G3": {
+      "at": "2026-11-29T02:08-05:00",
+      "summary": "T0.1 re-mined benchmark: 45,955 log-bearing bug reports with fix commits and gold files from 53 repos (52 Jira keys), memory of 676,021 resolved issues in 49 pools, one time-safe visible_memory() view. check_benchmark.py: 0 failures on (a) no fix in snapshot, gold present; (b) report key in own pool with same creation time, no future memory, boundary self-test; (c) no self/duplicate; (d) funnel and pool sizes match an independent PJD count. Critic review done; its points fixed (commit 311faa5) except the linkage rule, which is open as Q-017 with a filter default. Evidence: experiments/t0_1/RUNLOG.md, benchmark/datasheet.json."
+    }
+  },
+  "tasks": {
+    "T0.1": {
+      "title": "Re-mine the benchmark on 52 projects",
+      "status": "active",
+      "scope": [
+        "experiments/t0_1/**"
+      ]
+    },
+    "T0.2": {
+      "title": "Precedent labels: true precedent / look-alike / none",
+      "status": "todo",
+      "scope": [
+        "experiments/t0_2/**"
+      ]
+    },
+    "T0.3": {
+      "title": "Go / no-go check",
+      "status": "todo",
+      "scope": [
+        "experiments/t0_3/**"
+      ]
+    },
+    "T1.1": {
+      "title": "RQ1 how often the past repeats",
+      "status": "todo",
+      "scope": [
+        "experiments/t1_1/**"
+      ]
+    },
+    "T2.1": {
+      "title": "RQ2 find it sooner than people did",
+      "status": "todo",
+      "scope": [
+        "experiments/t2_1/**"
+      ]
+    },
+    "T3.1": {
+      "title": "RQ3 recognise an old bug that came back",
+      "status": "todo",
+      "scope": [
+        "experiments/t3_1/**"
+      ]
+    },
+    "T4.1": {
+      "title": "RQ4a how often retrievers return look-alikes",
+      "status": "todo",
+      "scope": [
+        "experiments/t4_1/**"
+      ]
+    },
+    "T4.2": {
+      "title": "RQ4b does a look-alike make the answer worse",
+      "status": "todo",
+      "scope": [
+        "experiments/t4_2/**",
+        "cluster/t4_2/**"
+      ]
+    },
+    "T5.1": {
+      "title": "RQ5 the ARISE gate",
+      "status": "todo",
+      "scope": [
+        "experiments/t5_1/**",
+        "src/arise_gate/**"
+      ]
+    },
+    "T6.1": {
+      "title": "RQ6 human check",
+      "status": "todo",
+      "scope": [
+        "experiments/t6_1/**"
+      ]
+    },
+    "T7.1": {
+      "title": "Related systems and duplicate-detection baselines",
+      "status": "todo",
+      "scope": [
+        "experiments/t7_1/**",
+        "experiments/t2_1/**",
+        "experiments/t3_1/**"
+      ]
+    },
+    "T7.2": {
+      "title": "Reproducibility and claim checks",
+      "status": "todo",
+      "scope": [
+        "experiments/t7_2/**"
+      ]
+    }
+  },
+  "active": "T0.1",
   "next_step": "Stage 2 (/scope-rq): break RQ1-RQ6 into tasks with contracts; first task = re-mining script for 52 projects + go/no-go check on the 31 cloned projects. Lock plan at G2.",
   "plan": {
-    "version": 0,
-    "locked": false
+    "version": 1,
+    "locked": true,
+    "sha": "c4e5fc3474e7cf8b4987bd6002f3e8fc8a753cb088720f8309160d4470af8f27"
   }
 }
