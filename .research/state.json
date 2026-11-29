@@ -12,19 +12,20 @@
       "how": "typed in chat"
     }
   },
-  "gate_requests": {
-    "G3": {
-      "at": "2026-11-29T02:08-05:00",
-      "summary": "T0.1 re-mined benchmark: 45,955 log-bearing bug reports with fix commits and gold files from 53 repos (52 Jira keys), memory of 676,021 resolved issues in 49 pools, one time-safe visible_memory() view. check_benchmark.py: 0 failures on (a) no fix in snapshot, gold present; (b) report key in own pool with same creation time, no future memory, boundary self-test; (c) no self/duplicate; (d) funnel and pool sizes match an independent PJD count. Critic review done; its points fixed (commit 311faa5) except the linkage rule, which is open as Q-017 with a filter default. Evidence: experiments/t0_1/RUNLOG.md, benchmark/datasheet.json."
-    }
-  },
+  "gate_requests": {},
   "tasks": {
     "T0.1": {
       "title": "Re-mine the benchmark on 52 projects",
-      "status": "active",
+      "status": "done",
       "scope": [
         "experiments/t0_1/**"
-      ]
+      ],
+      "g3": {
+        "by": "Yuvraj Sehgal",
+        "at": "2026-11-29T12:24-05:00",
+        "how": "typed in chat"
+      },
+      "done_at": "2026-11-29T12:24-05:00"
     },
     "T0.2": {
       "title": "Precedent labels: true precedent / look-alike / none",
@@ -108,8 +109,8 @@
       ]
     }
   },
-  "active": "T0.1",
-  "next_step": "Stage 2 (/scope-rq): break RQ1-RQ6 into tasks with contracts; first task = re-mining script for 52 projects + go/no-go check on the 31 cloned projects. Lock plan at G2.",
+  "active": null,
+  "next_step": "T0.2: precedent labels (true precedent / look-alike / none) from engineer links and git, with signature extraction for Java, Python, C/C++ and the 150-signature hand check. Q-017 (linkage rule) still open.",
   "plan": {
     "version": 1,
     "locked": true,

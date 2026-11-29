@@ -47,3 +47,7 @@ One line per entry. Read this first, then open only the entries you need.
 - [0043](0043-2026-11-28-t0-1-benchmark-mined-47-161-reports-in-53-repos-67.md) 2026-11-28 · note · T0.1 benchmark mined: 47,161 reports in 53 repos, 676,021 memory issues; integrity check 0 failures
 - [0044](0044-2026-11-28-t0-1-critic-review-checks-b-c-could-not-fail-reuse.md) 2026-11-28 · lesson · T0.1 critic review: checks (b),(c) could not fail; reused Jira keys across trackers, NaN uncertainty and final-resolution memory fixed; full re-mine (run 3) started
 - [0045](0045-2026-11-29-t0-1-run-3-done-45-955-reports-676-021-memory-issu.md) 2026-11-29 · note · T0.1 run 3 done: 45,955 reports, 676,021 memory issues, all checks 0 failures
+- [0046](0046-2026-11-29-g3-approved-for-t0-1.md) 2026-11-29 · gate · G3 approved for T0.1
+- [0047](0047-2026-11-29-g3-approved-for-t0-1.md) 2026-11-29 · gate · G3 approved for T0.1
+- [0048](0048-2026-11-29-t0-1-complete-re-mine-the-benchmark-on-52-projects.md) 2026-11-29 · task-done · T0.1 complete: Re-mine the benchmark on 52 projects
+- [0049](0049-2026-11-29-correction-to-0045.md) 2026-11-29 · amend · correction to 0045

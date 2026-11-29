@@ -5,11 +5,11 @@
 - **Gates passed:** G1 by Yuvraj Sehgal on 2026-11-28, G2 by Yuvraj Sehgal on 2026-11-28
 - **Next gate:** G3 for each task; stage 3 ends when all 12 tasks are done
 - **Plan:** version 1, locked
-- **Tasks:** 0 of 12 done
-- **Active task:** T0.1: Re-mine the benchmark on 52 projects
-- **Task scope:** experiments/t0_1/**
-- **Next step:** Stage 2 (/scope-rq): break RQ1-RQ6 into tasks with contracts; first task = re-mining script for 52 projects + go/no-go check on the 31 cloned projects. Lock plan at G2.
+- **Tasks:** 1 of 12 done
+- **Active task:** none
+- **Task scope:** -
+- **Next step:** T0.2: precedent labels (true precedent / look-alike / none) from engineer links and git, with signature extraction for Java, Python, C/C++ and the 150-signature hand check. Q-017 (linkage rule) still open.
 - **Open questions:** 0 blocking, 8 other (see QUESTIONS.md)
 - **Papers:** 11 registered: 0 read, 11 downloaded and not read yet, 0 candidates, 0 waiting for manual download, 0 unreadable, 0 unavailable
 - **Papers waiting for you to download:** 0 (see literature/MISSING.md)
-- **Waiting for approval:** G3
+- **Waiting for approval:** nothing
